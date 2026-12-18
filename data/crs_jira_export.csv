@@ -1,117 +1,240 @@
 key,summary,status,assignee,reporter,created,closed_date,frequency,client,estimated_completion_time,task_type,recurring_end_date,labels,parent_key
-CRS-2758,SHBP- Real Age Completion Test,Backlog,Brandon Boshers,Brandeus Davis,2026-11-21T22:10:17.446-0500,,weekly,SHBP,25.0,Onboarding,2040-07-31,,CRS-65
-CRS-2757,SHBP- Real Age Completion Test,Backlog,Brandon Boshers,Brandeus Davis,2026-11-21T19:07:25.663-0500,,weekly,SHBP,25.0,Onboarding,2040-07-31,,CRS-65
-CRS-2756,BCBS AZ- Run Weekly RAT and REG History Report,Backlog,Brandon Boshers,Brooke Lesser,2026-11-21T18:54:57.159-0500,,weekly,BCBSAZ,15.0,Onboarding,2040-07-31,,CRS-151
-CRS-2755,CareFirst - Medstar Bi-Weekly RAT Extract,Backlog,Brandon Boshers,Carl Veenendaal,2026-11-21T17:05:22.473-0500,,biweekly,CareFirst,15.0,Digital Engagement,2035-12-14,,CRS-914
-CRS-2754,CareFirst - Medstar Bi-Weekly RAT Extract,Backlog,Brandon Boshers,Carl Veenendaal,2026-11-21T15:03:30.252-0500,,biweekly,CareFirst,15.0,Digital Engagement,2035-12-14,,CRS-914
-CRS-2753,CareFirst - Medstar Bi-Weekly RAT Extract,Backlog,Brandon Boshers,Carl Veenendaal,2026-11-21T14:02:32.467-0500,,biweekly,CareFirst,15.0,Digital Engagement,2035-12-14,,CRS-914
-CRS-2752,BCBS AZ- Sundt strong DPR - Weekly,Backlog,Brandon Boshers,Brooke Lesser,2026-11-21T09:58:21.231-0500,,weekly,BCBSAZ,15.0,Rewards and Incentives,2027-07-02,,CRS-2024
-CRS-2751,Preventive Screening Reconciliation,Backlog,Scott Mann,Ginger Maloy,2026-11-20T18:09:43.414-0500,,one-time,Client Not Listed,,Rewards and Incentives,,Rush,
-CRS-2750,[ER_LEARNINGCAREGROUP] Term 12/31/2026,Backlog,Scott Mann,Michelle Martin,2026-11-20T12:12:58.662-0500,2026-03-31,one-time,,15.0,Billing,,,
+CRS-2889,Update JIRA reporting,Backlog,Dave Schardt,Dave Schardt,2026-12-17T16:16:07.356-0500,,one-time,,,Custom,,,
+CRS-2888,CareFirst - Care Management Forecast,Backlog,Adam Ibrahim,Adam Ibrahim,2026-12-17T09:09:11.716-0500,,biweekly,CareFirst,20.0,Care Management,2040-07-26,,CRS-162
+CRS-2887,CareFirst - CTQ Monthly Reports,Backlog,Adam Ibrahim,Adam Ibrahim,2026-12-17T09:08:57.741-0500,,monthly,CareFirst,60.0,Digital Therapeutics,2040-08-24,,CRS-315
+CRS-2886,HealthNet - UC ERN Combo Report,Backlog,Adam Ibrahim,Andrew Taylor,2026-12-17T09:08:53.699-0500,,monthly,HealthNet - CA,20.0,Digital Therapeutics,2040-08-16,,CRS-324
+CRS-2885,HealthNet - All PHID - Health Net Metrics (*Internal),Backlog,Adam Ibrahim,Andrew Taylor,2026-12-17T09:08:50.537-0500,,monthly,HealthNet - CA,20.0,Custom,2040-08-11,,CRS-325
+CRS-2884,Last Karsten Report,Done,Brandon Boshers,Brooke Lesser,2026-12-16T11:26:43.716-0500,2026-12-18,one-time,BCBSAZ,15.0,Rewards and Incentives,,Rush,
+CRS-2883,CareFirst New Registered Users Reporting,Backlog,Dave Schardt,Dave Schardt,2026-12-16T09:07:49.620-0500,,monthly,CareFirst,15.0,Digital Engagement,2036-07-15,,CRS-87
+CRS-2882,CareFirst WDM Ops Dashboard,Backlog,Dave Schardt,Dave Schardt,2026-12-16T09:07:46.618-0500,,monthly,CareFirst,20.0,Digital Engagement,2036-07-15,,CRS-88
+CRS-2881,Monthly Wellhub Activity Ingestion,Backlog,Brandon Boshers,Andrea Chait,2026-12-16T09:06:47.825-0500,,monthly,LAFRA,15.0,Fitness,2041-08-31,,CRS-744
+CRS-2880,AutoZone 2026 Monthly Reward Report,Backlog,Brandon Boshers,Christy Wilson,2026-12-16T09:06:31.259-0500,,monthly,AutoZone,45.0,Rewards and Incentives,2032-05-01,,CRS-1654
+CRS-2879,CareFirst Omada Monthly Analytics (html),In Progress,Dave Schardt,Dave Schardt,2026-12-16T09:06:12.207-0500,,monthly,,120.0,Digital Therapeutics,2027-12-31,,CRS-2878
+CRS-2877,Monthly Participation Report,Backlog,Brandon Boshers,Ginger Maloy,2026-12-15T09:02:18.071-0500,,monthly,SOT,240.0,Outcomes,2040-07-31,,CRS-138
+CRS-2876,Weekly Coaching Progress,Backlog,Brandon Boshers,Craig Petty,2026-12-15T09:02:06.552-0500,,weekly,SHBP,160.0,Coaching,2040-07-31,,CRS-150
+CRS-2875,"Monthly Summary Reports - UC, CalPers, SFHSS",Backlog,Brandon Boshers,Andrew Taylor,2026-12-15T09:01:58.413-0500,,monthly,HealthNet - CA,120.0,Coaching,2040-07-31,,CRS-154
+CRS-2874,BCBSAZ - Monthly Placemat (Member Count) Report,Backlog,Adam Ibrahim,Brooke Lesser,2026-12-15T09:01:45.457-0500,,monthly,BCBSAZ,15.0,Custom,2040-08-29,,CRS-225
+CRS-2873,"AEP Coaching Member Count, MAU, & Member Roster",Backlog,Adam Ibrahim,Christy Wilson,2026-12-15T09:01:42.026-0500,,monthly,AEP,15.0,Digital Engagement,2040-08-31,,CRS-226
+CRS-2872,CareFirst - ADR Redemption Report Biweekly Ftp Drop,Backlog,Adam Ibrahim,Adam Ibrahim,2026-12-15T09:00:58.448-0500,,biweekly,,,Rewards and Incentives,2039-02-24,,CRS-1324
+CRS-2871,CareFirst WDM Weekly Billing Counts,Backlog,Dave Schardt,Dave Schardt,2026-12-15T09:00:55.013-0500,,weekly,CareFirst,30.0,Coaching,2026-12-28,,CRS-1443
+CRS-2870,Loews Weekly Custom Report,Backlog,Brandon Boshers,Luke Staebell,2026-12-15T09:00:45.000-0500,,weekly,Loews Hotels,300.0,Rewards and Incentives,2027-01-05,,CRS-1827
+CRS-2869,CareFirst PG Weekly Update,Backlog,Dave Schardt,Dave Schardt,2026-12-15T09:00:19.658-0500,,weekly,CareFirst,30.0,PG,2027-04-19,,CRS-2571
+CRS-2868,Parsons New Hire Logic changes,Backlog,Dave Schardt,Dave Schardt,2026-12-14T19:06:27.656-0500,,one-time,,,Rewards and Incentives,,,
+CRS-2867,Please pull a Green Day report for Kohler Global including GDs earned in Feb.,Backlog,Scott Mann,Marynda Eich,2026-12-14T14:45:41.340-0500,,one-time,Kohler,,Custom,,"business-form, business-form-97",
+CRS-2866,Next Era- Q4 2026 Activity Report,Stakeholder Review,Adam Ibrahim,Neely Niemann,2026-12-14T09:53:17.524-0500,,one-time,NextEra,,Rewards and Incentives,,Rush,
+CRS-2865,CareFirst Ops Dashboard refresh,Backlog,Brandon Boshers,Dave Schardt,2026-12-14T09:01:09.213-0500,,monthly,CareFirst,15.0,Custom,2040-09-12,,CRS-320
+CRS-2864,Q1 Care Management Engagement Email Extract,Backlog,Adam Ibrahim,Brook Baldwin,2026-12-13T21:39:24.124-0500,,one-time,CareFirst,,Marketing,,,CRS-2859
+CRS-2863,Monthly Care Management In-App Messaging,Backlog,Adam Ibrahim,Brook Baldwin,2026-12-13T21:35:15.359-0500,,monthly,CareFirst,,Marketing,,,CRS-2859
+CRS-2862,Monthly Care Management Semi-Automated Email Campaign (Newly Eligible Only),Backlog,Adam Ibrahim,Brook Baldwin,2026-12-13T21:32:31.358-0500,,monthly,CareFirst,,Marketing,,,CRS-2859
+CRS-2861,Monthly Care Management SMS Extracts,Backlog,Adam Ibrahim,Brook Baldwin,2026-12-13T21:21:23.128-0500,,monthly,CareFirst,,Marketing,,,CRS-2859
+CRS-2860,Monthly Care Managment Letter Extracts,Backlog,Adam Ibrahim,Brook Baldwin,2026-12-13T20:58:56.245-0500,,monthly,CareFirst,,Marketing,,,CRS-2859
+CRS-2858,2027 CF Caremanagement ,Cancelled,Scott Mann,Brook Baldwin,2026-12-13T20:42:58.779-0500,,monthly,CareFirst,,Marketing,,,
+CRS-2857,SHBP- Real Age Completion Test,Backlog,Brandon Boshers,Brandeus Davis,2026-12-12T09:02:17.156-0500,,weekly,SHBP,25.0,Onboarding,2040-07-31,,CRS-65
+CRS-2856,Monthly Detailed Points Reports for Custom Groups,Backlog,Brandon Boshers,Brooke Lesser,2026-12-12T09:02:13.919-0500,,monthly,BCBSAZ,240.0,Rewards and Incentives,2040-07-31,,CRS-66
+CRS-2855,Monthly Lifestyle Coaching Report,Backlog,Brandon Boshers,Brooke Lesser,2026-12-12T09:02:10.743-0500,,monthly,BCBSAZ,45.0,Coaching,2040-07-31,,CRS-67
+CRS-2854,Monthly Challenge Report for Previous Month Challenges,Backlog,Brandon Boshers,Brooke Lesser,2026-12-12T09:01:49.367-0500,,monthly,BCBSAZ,30.0,Challenges,2040-07-31,,CRS-121
+CRS-2853,BCBS AZ- Run Weekly RAT and REG History Report,Backlog,Brandon Boshers,Brooke Lesser,2026-12-12T09:01:24.535-0500,,weekly,BCBSAZ,15.0,Onboarding,2040-07-31,,CRS-151
+CRS-2852,Carelinx's Identification File Using ADT File from Cigna,Backlog,Brandon Boshers,Brandon Boshers,2026-12-12T09:00:44.347-0500,,weekly,Lennar,15.0,Custom,2030-12-05,,CRS-963
+CRS-2851,BCBS AZ- Sundt strong DPR - Weekly,Backlog,Brandon Boshers,Brooke Lesser,2026-12-12T09:00:23.865-0500,,weekly,BCBSAZ,15.0,Rewards and Incentives,2027-07-02,,CRS-2024
+CRS-2850,Koch Monthly Steps for Health Report - Biweekly,Backlog,Brandon Boshers,Luke Staebell,2026-12-12T09:00:13.414-0500,,biweekly,Koch,15.0,Rewards and Incentives,2027-01-08,,CRS-2799
+CRS-2849,Next Era- Wellness Summary - BiWeekly Custom Extract,Backlog,Brandon Boshers,Neely Niemann,2026-12-11T09:04:18.020-0500,,biweekly,NextEra,30.0,Rewards and Incentives,2040-07-31,,CRS-126
+CRS-2848,Wellstar- 2025 Wellstar Program Report,Backlog,Brandon Boshers,Andrea Chait,2026-12-11T09:04:02.465-0500,,monthly,Wellstar,30.0,Rewards and Incentives,2040-07-31,,CRS-145
+CRS-2847,SSM Health points earned by Ministry Name Monthly report,Backlog,Brandon Boshers,Shylah Negovan,2026-12-11T09:03:09.872-0500,,monthly,SSM,15.0,Rewards and Incentives,2027-02-01,,CRS-1241
+CRS-2846,Delta- Annual Delta Benefit Plan Filings ,Backlog,Dave Schardt,Christy Wilson,2026-12-10T13:35:38.886-0500,,annual,Delta,,Rewards and Incentives,,"business-form, business-form-97",
+CRS-2845,Paramount Detail Points Report - Member Level,Backlog,Dave Schardt,Dave Schardt,2026-12-10T09:04:02.692-0500,,monthly,Paramount / Pro Medica,30.0,Rewards and Incentives,2030-07-15,,CRS-78
+CRS-2844,CareFirst - Care Management Billing File Review Process,Backlog,Adam Ibrahim,Adam Ibrahim,2026-12-10T09:02:00.658-0500,,monthly,CareFirst,200.0,Billing,2040-08-17,,CRS-358
+CRS-2843,Carefirst - Monthly ADR Rewards Invoicing ,Backlog,Adam Ibrahim,Adam Ibrahim,2026-12-10T09:00:31.506-0500,,monthly,CareFirst,220.0,Rewards and Incentives,2038-07-28,,CRS-2023
+CRS-2842,BCBSAZ House Account Report & Karsten Reports ,Done,Brandon Boshers,Brooke Lesser,2026-12-09T15:53:56.499-0500,2026-12-14,one-time,BCBSAZ,30.0,Rewards and Incentives,,Rush,
+CRS-2841,"HCSC Intake Form Movement, 2/1/27",Backlog,Brandon Boshers,Kelsey Eischeid,2026-12-09T12:03:41.796-0500,,daily,Client Not Listed,,Custom,,,
+CRS-2840,Lennar- GLP 1 Dashboard Bi Monthly,Backlog,Brandon Boshers,Marynda Eich,2026-12-09T09:01:14.946-0500,,monthly,Lennar,120.0,Advocacy,2040-07-31,,CRS-142
+CRS-2839,Weekly Coaching Progress,Done,Brandon Boshers,Craig Petty,2026-12-09T09:01:08.835-0500,2026-12-14,weekly,SHBP,160.0,Coaching,2040-07-31,,CRS-150
+CRS-2838,Loews Weekly Custom Report,Done,Brandon Boshers,Luke Staebell,2026-12-09T09:00:22.680-0500,2026-12-14,weekly,Loews Hotels,300.0,Rewards and Incentives,2027-01-05,,CRS-1827
+CRS-2837,CareFirst - WR Grace CTQ Updates,Backlog,Adam Ibrahim,Adam Ibrahim,2026-12-08T12:56:18.593-0500,,one-time,CareFirst,,Coaching,,,
+CRS-2836,Delta Division by Department Summary,Backlog,Dave Schardt,Dave Schardt,2026-12-08T09:02:13.902-0500,,monthly,Delta,30.0,Digital Engagement,2030-07-15,,CRS-74
+CRS-2835,Delta Air DHR and DWR Rewards Report,Backlog,Dave Schardt,Dave Schardt,2026-12-08T09:02:09.651-0500,,monthly,Delta,30.0,Rewards and Incentives,2030-07-15,,CRS-75
+CRS-2834,Delta Air DHR and DWR Activity Report,Backlog,Dave Schardt,Dave Schardt,2026-12-08T09:02:06.596-0500,,monthly,Delta,20.0,Digital Engagement,2030-07-15,,CRS-76
+CRS-2833,Delta DWR Redemptions Reporting,Backlog,Dave Schardt,Dave Schardt,2026-12-08T09:02:03.912-0500,,monthly,Delta,30.0,Digital Engagement,2030-07-15,,CRS-77
+CRS-2832,CareFirst Top Employers (quaterly report),Backlog,Dave Schardt,Dave Schardt,2026-12-08T09:02:00.251-0500,,quarterly,CareFirst,180.0,Custom,2036-07-15,,CRS-80
+CRS-2831,CareFirst Billing - CFA Send,Backlog,Dave Schardt,Dave Schardt,2026-12-08T09:01:50.749-0500,,monthly,CareFirst,15.0,Billing,2039-07-11,,CRS-92
+CRS-2830,Delta - No Rewards MAU,Backlog,Dave Schardt,Dave Schardt,2026-12-08T09:01:40.155-0500,,monthly,Delta,30.0,Digital Engagement,2040-07-16,,CRS-129
+CRS-2829,Cencora (Amerisource Bergen prior) Challenge (Location) Report,Backlog,Dave Schardt,Dave Schardt,2026-12-08T09:01:04.711-0500,,monthly,Cencora,30.0,Challenges,2037-08-14,,CRS-362
+CRS-2828,CareFirst PG Weekly Update,Done,Dave Schardt,Dave Schardt,2026-12-08T09:00:16.371-0500,2026-12-15,weekly,CareFirst,120.0,PG,2027-04-19,,CRS-2571
+CRS-2827,SHBP- Real Age Completion Test,Done,Brandon Boshers,Brandeus Davis,2026-12-07T11:20:32.375-0500,2026-12-11,weekly,SHBP,25.0,Onboarding,2040-07-31,,CRS-65
+CRS-2826,Kohler- Monthly Medical Plan File,Backlog,Brandon Boshers,Marynda Eich,2026-12-07T11:20:13.491-0500,,monthly,Kohler,30.0,Rewards and Incentives,2040-07-31,,CRS-122
+CRS-2825,Kohler- Monthly Reporting By Cohort table,Backlog,Brandon Boshers,Marynda Eich,2026-12-07T11:20:10.625-0500,,monthly,Kohler,45.0,Digital Engagement,2040-07-31,,CRS-123
+CRS-2824,Kohler- Monthly Medical Plan File Member Level File,Backlog,Brandon Boshers,Marynda Eich,2026-12-07T11:20:05.577-0500,,monthly,Kohler,45.0,Rewards and Incentives,2040-07-31,,CRS-127
+CRS-2823,Lennar Biweekly GLP1 Marketing Email - Temp Custom Process,Backlog,Brandon Boshers,Marynda Eich,2026-12-07T11:19:55.312-0500,,monthly,Lennar,120.0,Advocacy,2040-07-31,,CRS-136
+CRS-2822,BCBS AZ- Run Weekly RAT and REG History Report,Done,Brandon Boshers,Brooke Lesser,2026-12-07T11:19:46.436-0500,2026-12-11,weekly,BCBSAZ,15.0,Onboarding,2040-07-31,,CRS-151
+CRS-2821,CareFirst - Medstar Bi-Weekly RAT Extract,Backlog,Brandon Boshers,Carl Veenendaal,2026-12-07T11:19:11.646-0500,,biweekly,CareFirst,15.0,Digital Engagement,2035-12-14,,CRS-914
+CRS-2820,CareFirst WDM Weekly Billing Counts,Done,Dave Schardt,Dave Schardt,2026-12-07T11:19:03.845-0500,2026-12-14,weekly,CareFirst,30.0,Coaching,2026-12-28,,CRS-1443
+CRS-2819,BCBS AZ- Sundt strong DPR - Weekly,Done,Brandon Boshers,Brooke Lesser,2026-12-07T10:50:37.091-0500,2026-12-11,weekly,BCBSAZ,15.0,Rewards and Incentives,2027-07-02,,CRS-2024
+CRS-2818,CareFirst Billing - Biometrics,Backlog,Dave Schardt,Dave Schardt,2026-12-05T10:57:17.081-0500,,monthly,CareFirst,,Billing,2040-08-01,,CRS-363
+CRS-2817,CareFirst Billing File updates,Backlog,Dave Schardt,Dave Schardt,2026-12-05T10:56:57.713-0500,,monthly,CareFirst,60.0,Billing,2030-04-05,,CRS-1540
+CRS-2816,Parsons - Rewards Completion Report-Hard Date,Backlog,Dave Schardt,Dave Schardt,2026-12-04T16:07:38.452-0500,,monthly,Parsons,15.0,Rewards and Incentives,2040-07-16,,CRS-132
+CRS-2815,CareFirst - Acquisition Emails - Monthly,Backlog,Adam Ibrahim,Brook Baldwin,2026-12-04T15:59:11.864-0500,,monthly,CareFirst,30.0,Marketing,2040-07-19,,CRS-163
+CRS-2814,"CareFirst - ERN Monthly Billing (DPP, WL, ME)",Backlog,Adam Ibrahim,Adam Ibrahim,2026-12-04T15:59:06.621-0500,,monthly,CareFirst,150.0,Billing,2040-08-22,,CRS-222
+CRS-2813,SHBP 2026 Program Points Not Transferring,Done,Brandon Boshers,Shylah Negovan,2026-12-04T15:18:07.352-0500,2026-12-11,one-time,SHBP,60.0,Rewards and Incentives,,Rush,
+CRS-2812,Transamerica: HSA earnings by members with HDHP coverage,Backlog,Brandon Boshers,Andrea Chait,2026-12-04T15:12:04.648-0500,,one-time,Transamerica,60.0,Rewards and Incentives,,"business-form, business-form-97",
+CRS-2811,CareFirst - Monthly Omada file transfer,Backlog,Dave Schardt,Dave Schardt,2026-12-04T14:41:32.843-0500,,monthly,CareFirst,30.0,Digital Therapeutics,2028-10-02,,CRS-679
+CRS-2810,Trelleborg - 2026 Medical Plan Rewards Program,Backlog,Adam Ibrahim,Marynda Eich,2026-12-04T13:57:58.344-0500,,biweekly,Trelleborg,30.0,Rewards and Incentives,2040-12-31,,CRS-956
+CRS-2809,CareFirst- Smart Dollar and Ovia Billing Report,Backlog,Dave Schardt,Dave Schardt,2026-12-03T09:01:48.483-0500,,monthly,Client Not Listed,60.0,Billing,2036-07-15,,CRS-81
+CRS-2808,CareFirst Billing - Ovia,Backlog,Dave Schardt,Dave Schardt,2026-12-03T09:01:45.552-0500,,monthly,CareFirst,60.0,Billing,2036-07-15,,CRS-84
+CRS-2807,CareFirst Billing - Omada,Backlog,Dave Schardt,Dave Schardt,2026-12-03T09:01:04.788-0500,,monthly,CareFirst,60.0,Billing,2040-08-13,,CRS-219
+CRS-2806,CareFirst WDM Billing,Backlog,Dave Schardt,Dave Schardt,2026-12-03T09:00:56.172-0500,,monthly,CareFirst,60.0,Billing,2040-08-27,,CRS-274
+CRS-2805,Niagara Monthly- Walmart Redemption Report,Done,Brandon Boshers,Luke Staebell,2026-12-02T11:11:48.324-0500,2026-12-11,one-time,Niagara Bottling Company,90.0,Custom,,Rush,
+CRS-2804,"CareFirst Billing - Admin. Services, CTQ, SD and CFA",Backlog,Dave Schardt,Dave Schardt,2026-12-02T09:02:13.133-0500,,monthly,CareFirst,180.0,Billing,2036-07-15,,CRS-86
+CRS-2803,SHBP- Monthly Billing Deliverables,Backlog,Brandon Boshers,Brandon Boshers,2026-12-02T09:01:58.183-0500,,monthly,SHBP,780.0,Billing,2040-07-31,,CRS-120
+CRS-2802,Koch Monthly Steps for Health Report - Biweekly,Done,Brandon Boshers,Luke Staebell,2026-12-02T09:00:12.985-0500,2026-12-11,biweekly,Koch,15.0,Rewards and Incentives,2027-01-08,,CRS-2799
+CRS-2801,SHBP- Targeted file for SHBP - 9am health comms,On Hold,Brandon Boshers,Shylah Negovan,2026-12-01T13:58:09.153-0500,,one-time,SHBP,,Custom,,Rush,
+CRS-2800,BCI- Need to Provide Credit to Members for Missing Wellness Exams,Done,Adam Ibrahim,Andrew Taylor,2026-12-01T11:18:03.111-0500,2026-12-09,one-time,BCI,45.0,Rewards and Incentives,,Rush,
+CRS-2798,SHBP- Real Age Completion Test,Done,Brandon Boshers,Brandeus Davis,2026-12-01T09:02:53.408-0500,2026-12-07,weekly,SHBP,25.0,Onboarding,2040-07-31,,CRS-65
+CRS-2797,CareFirst Ovia Incentive Tracking File,Backlog,Dave Schardt,Dave Schardt,2026-12-01T09:02:36.926-0500,,monthly,CareFirst,30.0,Digital Engagement,2036-07-15,,CRS-89
+CRS-2796,CareFirst Monthly PG's (RealAge and Coaching),Backlog,Dave Schardt,Dave Schardt,2026-12-01T09:02:34.202-0500,,monthly,CareFirst,60.0,Digital Engagement,2036-07-15,,CRS-90
+CRS-2795,Weekly Coaching Progress,Done,Brandon Boshers,Craig Petty,2026-12-01T09:02:08.729-0500,2026-12-08,weekly,SHBP,160.0,Coaching,2040-07-31,,CRS-150
+CRS-2794,CareFirst - Care Management Forecast,Done,Adam Ibrahim,Adam Ibrahim,2026-12-01T09:02:00.749-0500,2026-12-16,biweekly,CareFirst,20.0,Care Management,2040-07-26,,CRS-162
+CRS-2793,Carelinx's Identification File Using ADT File from Cigna,Done,Brandon Boshers,Brandon Boshers,2026-12-01T09:01:29.245-0500,2026-12-11,weekly,Lennar,15.0,Custom,2030-12-05,,CRS-963
+CRS-2792,CareFirst - IDS Mailing Campaign for Care Management,Backlog,Adam Ibrahim,Brook Baldwin,2026-12-01T09:01:21.737-0500,,monthly,CareFirst,,Care Management,2042-01-14,,CRS-1155
+CRS-2791,CareFirst - ADR Redemption Report Biweekly Ftp Drop,Done,Adam Ibrahim,Adam Ibrahim,2026-12-01T09:01:12.955-0500,2026-12-14,biweekly,,15.0,Rewards and Incentives,2039-02-24,,CRS-1324
+CRS-2790,CareFirst WDM Weekly Billing Counts,Done,Dave Schardt,Dave Schardt,2026-12-01T09:01:07.661-0500,2026-12-07,weekly,CareFirst,30.0,Coaching,2026-12-28,,CRS-1443
+CRS-2789,Loews Weekly Custom Report,Done,Brandon Boshers,Luke Staebell,2026-12-01T09:00:55.991-0500,2026-12-08,weekly,Loews Hotels,300.0,Rewards and Incentives,2027-01-05,,CRS-1827
+CRS-2788,CareFirst PG Weekly Update,Done,Dave Schardt,Dave Schardt,2026-12-01T09:00:36.446-0500,2026-12-07,weekly,CareFirst,45.0,PG,2027-04-19,,CRS-2571
+CRS-2787,ER_ENSEMBLEHEALTH Terming 1/1/2027,Backlog,,Kelsey Eischeid,2026-11-30T13:46:15.661-0500,2026-03-31,one-time,Ensemble Health,15.0,Billing,,Ensemble,
+CRS-2786,Need Fresenius GUID's to be applied ,Done,Brandon Boshers,Christy Wilson,2026-11-30T10:21:02.296-0500,2026-11-30,one-time,Fresenius,60.0,Rewards and Incentives,,Rush,
+CRS-2785,LAFRA: Retiree & Active 2026 data (digital engagement & fitness),Backlog,Brandon Boshers,Andrea Chait,2026-11-29T10:19:56.816-0500,2026-01-15,annual,LAFRA,300.0,Fitness,,Rush,
+CRS-2784,Next Era- Wellness Summary - BiWeekly Custom Extract,Done,Brandon Boshers,Neely Niemann,2026-11-26T18:06:52.061-0500,2026-12-10,biweekly,NextEra,30.0,Rewards and Incentives,2040-07-31,,CRS-126
+CRS-2782,BCBS AZ- Run Weekly RAT and REG History Report,Done,Brandon Boshers,Brooke Lesser,2026-11-26T16:04:46.135-0500,2026-12-07,weekly,BCBSAZ,15.0,Onboarding,2040-07-31,,CRS-151
+CRS-2781,Carelinx's Identification File Using ADT File from Cigna,Done,Brandon Boshers,Brandon Boshers,2026-11-26T09:58:48.030-0500,2026-11-30,weekly,Lennar,15.0,Custom,2030-12-05,,CRS-963
+CRS-2780,BCI Refire Error 5.1.26 - Update and Evaluate Loss,Backlog,Brandon Boshers,Andrew Taylor,2026-11-26T09:29:32.543-0500,,monthly,BCI,360.0,Rewards and Incentives,2027-01-14,,CRS-1744
+CRS-2779,BCBS AZ- Sundt strong DPR - Weekly,Done,Brandon Boshers,Brooke Lesser,2026-11-26T09:29:27.057-0500,2026-12-07,weekly,BCBSAZ,15.0,Rewards and Incentives,2027-07-02,,CRS-2024
+CRS-2778,Weekly Coaching Progress,Done,Brandon Boshers,Craig Petty,2026-11-25T09:01:03.368-0500,2026-11-30,weekly,SHBP,160.0,Coaching,2040-07-31,,CRS-150
+CRS-2777,Loews Weekly Custom Report,Done,Brandon Boshers,Luke Staebell,2026-11-25T09:00:21.156-0500,2026-11-30,weekly,Loews Hotels,300.0,Rewards and Incentives,2027-01-05,,CRS-1827
+CRS-2776,Lennar - INT0091 Rewards Payout File - Pay Date 12/3/2027,Backlog,Brandon Boshers,Marynda Eich,2026-11-24T17:16:51.979-0500,,monthly,Lennar,,Rewards and Incentives,,,CRS-2763
+CRS-2775,Lennar - INT0091 Rewards Payout File - Pay Date 11/5/2027,Backlog,Brandon Boshers,Marynda Eich,2026-11-24T17:16:50.724-0500,,monthly,Lennar,,Rewards and Incentives,,,CRS-2763
+CRS-2774,Lennar - INT0091 Rewards Payout File - Pay Date 10/8/2027,Backlog,Brandon Boshers,Marynda Eich,2026-11-24T17:16:49.456-0500,,monthly,Lennar,,Rewards and Incentives,,,CRS-2763
+CRS-2773,Lennar - INT0091 Rewards Payout File - Pay Date 9/10/2027,Backlog,Brandon Boshers,Marynda Eich,2026-11-24T17:16:48.022-0500,,monthly,Lennar,,Rewards and Incentives,,,CRS-2763
+CRS-2772,Lennar - INT0091 Rewards Payout File - Pay Date 8/13/2027,Backlog,Brandon Boshers,Marynda Eich,2026-11-24T17:16:46.783-0500,,monthly,Lennar,,Rewards and Incentives,,,CRS-2763
+CRS-2771,Lennar - INT0091 Rewards Payout File - Pay Date 7/2/2027,Backlog,Brandon Boshers,Marynda Eich,2026-11-24T17:16:45.527-0500,,monthly,Lennar,,Rewards and Incentives,,,CRS-2763
+CRS-2770,Lennar - INT0091 Rewards Payout File - Pay Date 6/4/2027,Backlog,Brandon Boshers,Marynda Eich,2026-11-24T17:16:44.230-0500,,monthly,Lennar,,Rewards and Incentives,,,CRS-2763
+CRS-2769,Lennar - INT0091 Rewards Payout File - Pay Date 5/7/2027,Backlog,Brandon Boshers,Marynda Eich,2026-11-24T17:16:42.900-0500,,monthly,Lennar,,Rewards and Incentives,,,CRS-2763
+CRS-2768,Lennar - INT0091 Rewards Payout File - Pay Date 4/9/2027,Backlog,Brandon Boshers,Marynda Eich,2026-11-24T17:16:41.680-0500,,monthly,Lennar,,Rewards and Incentives,,,CRS-2763
+CRS-2767,Lennar - INT0091 Rewards Payout File - Pay Date 3/12/2027,Backlog,Brandon Boshers,Marynda Eich,2026-11-24T17:16:40.470-0500,,monthly,Lennar,,Rewards and Incentives,,,CRS-2763
+CRS-2766,Lennar - INT0091 Rewards Payout File - Pay Date 2/26/2027,Backlog,Brandon Boshers,Marynda Eich,2026-11-24T17:16:39.097-0500,,monthly,Lennar,,Rewards and Incentives,,,CRS-2763
+CRS-2765,Lennar - INT0091 Rewards Payout File - Pay Date 2/12/2027,Backlog,Brandon Boshers,Marynda Eich,2026-11-24T17:16:37.817-0500,,monthly,Lennar,,Rewards and Incentives,,,CRS-2763
+CRS-2764,Lennar - INT0091 Rewards Payout File - Pay Date 1/15/2027,Backlog,Brandon Boshers,Marynda Eich,2026-11-24T17:16:36.475-0500,,monthly,Lennar,,Rewards and Incentives,,,CRS-2763
+CRS-2762,Parsons Annual Payroll File-2026-Hard date,Done,Dave Schardt,Dave Schardt,2026-11-24T16:22:30.788-0500,2026-12-07,one-time,Parsons,60.0,Rewards and Incentives,,,
+CRS-2761,CareFirst WDM Weekly Billing Counts,Done,Dave Schardt,Dave Schardt,2026-11-24T09:00:31.661-0500,2026-12-01,weekly,CareFirst,30.0,Coaching,2026-12-28,,CRS-1443
+CRS-2760,CareFirst PG Weekly Update,Done,Dave Schardt,Dave Schardt,2026-11-24T09:00:12.442-0500,2026-12-01,weekly,CareFirst,30.0,PG,2027-04-19,,CRS-2571
+CRS-2759,APL - Last DPR Delivered Early,Done,Brandon Boshers,Brooke Lesser,2026-11-23T13:03:32.127-0500,2026-12-07,one-time,BCBSAZ,30.0,Rewards and Incentives,,Rush,
+CRS-2758,SHBP- Real Age Completion Test,Done,Brandon Boshers,Brandeus Davis,2026-11-21T22:10:17.446-0500,2026-11-30,weekly,SHBP,25.0,Onboarding,2040-07-31,,CRS-65
+CRS-2756,BCBS AZ- Run Weekly RAT and REG History Report,Done,Brandon Boshers,Brooke Lesser,2026-11-21T18:54:57.159-0500,2026-11-25,weekly,BCBSAZ,15.0,Onboarding,2040-07-31,,CRS-151
+CRS-2753,CareFirst - Medstar Bi-Weekly RAT Extract,Done,Brandon Boshers,Carl Veenendaal,2026-11-21T14:02:32.467-0500,2026-12-07,biweekly,CareFirst,15.0,Digital Engagement,2035-12-14,,CRS-914
+CRS-2752,BCBS AZ- Sundt strong DPR - Weekly,Done,Brandon Boshers,Brooke Lesser,2026-11-21T09:58:21.231-0500,2026-11-25,weekly,BCBSAZ,15.0,Rewards and Incentives,2027-07-02,,CRS-2024
+CRS-2751,Preventive Screening Reconciliation,Done,Brandon Boshers,Ginger Maloy,2026-11-20T18:09:43.414-0500,2026-11-30,one-time,Client Not Listed,150.0,Rewards and Incentives,,Rush,
+CRS-2750,[ER_LEARNINGCAREGROUP] Term 12/31/2026,Done,Scott Mann,Michelle Martin,2026-11-20T12:12:58.662-0500,2026-12-08,one-time,,15.0,Billing,,,
 CRS-2749,Tivity Fitness Quarterly Activity Reports,Backlog,Brandon Boshers,Brandon Boshers,2026-11-20T09:04:07.235-0500,,quarterly,Fitness Clients,200.0,Fitness,2040-07-31,,CRS-143
 CRS-2748,Challenge Enrollments for Current Month Challenge,Backlog,Brandon Boshers,Brandon Boshers,2026-11-19T09:03:02.595-0500,,monthly,AEP,30.0,Challenges,2040-07-31,,CRS-70
 CRS-2747,EMD - Cooking Class (Soups 101) Bulk Refire,Done,Brandon Boshers,Shylah Negovan,2026-11-18T20:10:22.149-0500,2026-11-20,one-time,EMD,120.0,Rewards and Incentives,,,
 CRS-2746,LAPRA: QAR data covering Jan-Dec 2026,Backlog,Scott Mann,Andrea Chait,2026-11-18T14:03:55.022-0500,,one-time,LAPRA,,Fitness,,"business-form, business-form-97",
-CRS-2745,Weekly Coaching Progress,Backlog,Brandon Boshers,Craig Petty,2026-11-18T09:19:49.227-0500,,weekly,SHBP,160.0,Coaching,2040-07-31,,CRS-150
-CRS-2744,CareFirst - Care Management IDS Process - Monthly,Backlog,Adam Ibrahim,Adam Ibrahim,2026-11-18T09:19:42.963-0500,,monthly,CareFirst,360.0,Care Management,2040-07-31,,CRS-161
-CRS-2743,CareFirst - Care Management Forecast,Backlog,Adam Ibrahim,Adam Ibrahim,2026-11-18T09:19:40.241-0500,,biweekly,CareFirst,20.0,Care Management,2040-07-26,,CRS-162
-CRS-2742,Loews Weekly Custom Report,Backlog,Brandon Boshers,Luke Staebell,2026-11-18T09:19:08.420-0500,,weekly,Loews Hotels,300.0,Rewards and Incentives,2027-01-05,,CRS-1827
-CRS-2741,CareFirst PG Weekly Update,Backlog,Dave Schardt,Dave Schardt,2026-11-18T09:18:56.876-0500,,weekly,CareFirst,30.0,PG,2027-04-19,,CRS-2571
+CRS-2745,Weekly Coaching Progress,Done,Brandon Boshers,Craig Petty,2026-11-18T09:19:49.227-0500,2026-11-24,weekly,SHBP,160.0,Coaching,2040-07-31,,CRS-150
+CRS-2744,CareFirst - Care Management IDS Process - Monthly,In Progress,Adam Ibrahim,Adam Ibrahim,2026-11-18T09:19:42.963-0500,,monthly,CareFirst,360.0,Care Management,2040-07-31,,CRS-161
+CRS-2743,CareFirst - Care Management Forecast,Done,Adam Ibrahim,Adam Ibrahim,2026-11-18T09:19:40.241-0500,2026-12-01,biweekly,CareFirst,20.0,Care Management,2040-07-26,,CRS-162
+CRS-2742,Loews Weekly Custom Report,Done,Brandon Boshers,Luke Staebell,2026-11-18T09:19:08.420-0500,2026-11-24,weekly,Loews Hotels,300.0,Rewards and Incentives,2027-01-05,,CRS-1827
+CRS-2741,CareFirst PG Weekly Update,Done,Dave Schardt,Dave Schardt,2026-11-18T09:18:56.876-0500,2026-11-23,weekly,CareFirst,60.0,PG,2027-04-19,,CRS-2571
 CRS-2740,CareFirst Admin Billing research,Backlog,Dave Schardt,Dave Schardt,2026-11-17T16:45:47.836-0500,,one-time,CareFirst,,Billing,,,
 CRS-2739,SHBP- Real Age Completion Test,Done,Brandon Boshers,Brandeus Davis,2026-11-17T09:02:08.033-0500,2026-11-20,weekly,SHBP,25.0,Onboarding,2040-07-31,,CRS-65
-CRS-2738,Paramount Detail Points Report - Member Level,Backlog,Dave Schardt,Dave Schardt,2026-11-17T09:01:59.140-0500,,monthly,Paramount / Pro Medica,30.0,Rewards and Incentives,2030-07-15,,CRS-78
-CRS-2737,CareFirst New Registered Users Reporting,Backlog,Dave Schardt,Dave Schardt,2026-11-17T09:01:53.569-0500,,monthly,CareFirst,15.0,Digital Engagement,2036-07-15,,CRS-87
-CRS-2736,CareFirst WDM Ops Dashboard,Backlog,Dave Schardt,Dave Schardt,2026-11-17T09:01:51.135-0500,,monthly,CareFirst,20.0,Digital Engagement,2036-07-15,,CRS-88
-CRS-2735,Kohler- Monthly Medical Plan File Member Level File,Backlog,Brandon Boshers,Marynda Eich,2026-11-17T09:01:39.641-0500,,monthly,Kohler,45.0,Rewards and Incentives,2040-07-31,,CRS-127
+CRS-2738,Paramount Detail Points Report - Member Level,Done,Dave Schardt,Dave Schardt,2026-11-17T09:01:59.140-0500,2026-12-09,monthly,Paramount / Pro Medica,30.0,Rewards and Incentives,2030-07-15,,CRS-78
+CRS-2737,CareFirst New Registered Users Reporting,Done,Dave Schardt,Dave Schardt,2026-11-17T09:01:53.569-0500,2026-12-15,monthly,CareFirst,15.0,Digital Engagement,2036-07-15,,CRS-87
+CRS-2736,CareFirst WDM Ops Dashboard,Done,Dave Schardt,Dave Schardt,2026-11-17T09:01:51.135-0500,2026-12-15,monthly,CareFirst,45.0,Digital Engagement,2036-07-15,,CRS-88
+CRS-2735,Kohler- Monthly Medical Plan File Member Level File,Done,Brandon Boshers,Marynda Eich,2026-11-17T09:01:39.641-0500,2026-12-07,monthly,Kohler,45.0,Rewards and Incentives,2040-07-31,,CRS-127
 CRS-2734,Lennar Biweekly GLP1 Marketing Email - Temp Custom Process,Backlog,Brandon Boshers,Marynda Eich,2026-11-17T09:01:32.385-0500,,monthly,Lennar,120.0,Advocacy,2040-07-31,,CRS-137
-CRS-2733,Monthly Participation Report,Backlog,Brandon Boshers,Ginger Maloy,2026-11-17T09:01:29.921-0500,,monthly,SOT,240.0,Outcomes,2040-07-31,,CRS-138
-CRS-2732,"Monthly Summary Reports - UC, CalPers, SFHSS",Backlog,Brandon Boshers,Andrew Taylor,2026-11-17T09:01:21.693-0500,,monthly,HealthNet - CA,120.0,Coaching,2040-07-31,,CRS-154
-CRS-2731,CareFirst - CTQ Monthly Reports,Backlog,Adam Ibrahim,Adam Ibrahim,2026-11-17T09:01:07.892-0500,,monthly,CareFirst,60.0,Digital Therapeutics,2040-08-24,,CRS-315
-CRS-2730,EMD Millipore- Monthly Non-completers of Biometric Screening and Annual Physical Among Registered Population,Backlog,Brandon Boshers,Conner Erickson,2026-11-17T09:01:05.319-0500,,monthly,EMD,30.0,Rewards and Incentives,2035-08-01,,CRS-318
-CRS-2729,EMD Millipore- Monthly EMD Millipore- Non-Registrant Report- Danvers location,Backlog,Brandon Boshers,Conner Erickson,2026-11-17T09:00:55.448-0500,,monthly,EMD,30.0,Rewards and Incentives,2035-08-01,,CRS-427
-CRS-2728,Monthly Wellhub Activity Ingestion,Backlog,Brandon Boshers,Andrea Chait,2026-11-17T09:00:44.111-0500,,monthly,LAFRA,15.0,Fitness,2041-08-31,,CRS-744
-CRS-2727,Carelinx's Identification File Using ADT File from Cigna,Backlog,Brandon Boshers,Brandon Boshers,2026-11-17T09:00:38.516-0500,,weekly,Lennar,15.0,Custom,2030-12-05,,CRS-963
-CRS-2726,CareFirst WDM Weekly Billing Counts,Backlog,Dave Schardt,Dave Schardt,2026-11-17T09:00:32.401-0500,,weekly,CareFirst,30.0,Coaching,2026-12-28,,CRS-1443
+CRS-2733,Monthly Participation Report,Done,Brandon Boshers,Ginger Maloy,2026-11-17T09:01:29.921-0500,2026-12-15,monthly,SOT,240.0,Outcomes,2040-07-31,,CRS-138
+CRS-2732,"Monthly Summary Reports - UC, CalPers, SFHSS",Done,Brandon Boshers,Andrew Taylor,2026-11-17T09:01:21.693-0500,2026-12-14,monthly,HealthNet - CA,120.0,Coaching,2040-07-31,,CRS-154
+CRS-2731,CareFirst - CTQ Monthly Reports,Done,Adam Ibrahim,Adam Ibrahim,2026-11-17T09:01:07.892-0500,2026-12-16,monthly,CareFirst,60.0,Digital Therapeutics,2040-08-24,,CRS-315
+CRS-2730,EMD Millipore- Monthly Non-completers of Biometric Screening and Annual Physical Among Registered Population,Done,Brandon Boshers,Conner Erickson,2026-11-17T09:01:05.319-0500,2026-12-15,monthly,EMD,30.0,Rewards and Incentives,2035-08-01,,CRS-318
+CRS-2729,EMD Millipore- Monthly EMD Millipore- Non-Registrant Report- Danvers location,Done,Brandon Boshers,Conner Erickson,2026-11-17T09:00:55.448-0500,2026-12-15,monthly,EMD,30.0,Rewards and Incentives,2035-08-01,,CRS-427
+CRS-2728,Monthly Wellhub Activity Ingestion,Done,Brandon Boshers,Andrea Chait,2026-11-17T09:00:44.111-0500,2026-12-15,monthly,LAFRA,15.0,Fitness,2041-08-31,,CRS-744
+CRS-2727,Carelinx's Identification File Using ADT File from Cigna,Done,Brandon Boshers,Brandon Boshers,2026-11-17T09:00:38.516-0500,2026-11-25,weekly,Lennar,15.0,Custom,2030-12-05,,CRS-963
+CRS-2726,CareFirst WDM Weekly Billing Counts,Done,Dave Schardt,Dave Schardt,2026-11-17T09:00:32.401-0500,2026-11-23,weekly,CareFirst,30.0,Coaching,2026-12-28,,CRS-1443
 CRS-2725,CareFirst Quarterly PG Ops member lists,Backlog,Dave Schardt,Dave Schardt,2026-11-17T09:00:29.531-0500,,quarterly,CareFirst,,Coaching,2027-02-26,,CRS-1466
-CRS-2724,Monthly Detailed Points Reports for Custom Groups,Backlog,Brandon Boshers,Brooke Lesser,2026-11-14T14:02:33.508-0500,,monthly,BCBSAZ,240.0,Rewards and Incentives,2040-07-31,,CRS-66
-CRS-2723,Monthly Lifestyle Coaching Report,Backlog,Brandon Boshers,Brooke Lesser,2026-11-14T14:02:31.761-0500,,monthly,BCBSAZ,45.0,Coaching,2040-07-31,,CRS-67
-CRS-2722,Monthly Challenge Report for Previous Month Challenges,Backlog,Brandon Boshers,Brooke Lesser,2026-11-14T14:02:23.116-0500,,monthly,BCBSAZ,30.0,Challenges,2040-07-31,,CRS-121
-CRS-2721,Next Era- Wellness Summary - BiWeekly Custom Extract,Backlog,Brandon Boshers,Neely Niemann,2026-11-14T14:02:20.043-0500,,biweekly,NextEra,30.0,Rewards and Incentives,2040-07-31,,CRS-126
+CRS-2724,Monthly Detailed Points Reports for Custom Groups,Done,Brandon Boshers,Brooke Lesser,2026-11-14T14:02:33.508-0500,2026-12-11,monthly,BCBSAZ,240.0,Rewards and Incentives,2040-07-31,,CRS-66
+CRS-2723,Monthly Lifestyle Coaching Report,Done,Brandon Boshers,Brooke Lesser,2026-11-14T14:02:31.761-0500,2026-12-11,monthly,BCBSAZ,45.0,Coaching,2040-07-31,,CRS-67
+CRS-2722,Monthly Challenge Report for Previous Month Challenges,Done,Brandon Boshers,Brooke Lesser,2026-11-14T14:02:23.116-0500,2026-12-11,monthly,BCBSAZ,30.0,Challenges,2040-07-31,,CRS-121
+CRS-2721,Next Era- Wellness Summary - BiWeekly Custom Extract,Done,Brandon Boshers,Neely Niemann,2026-11-14T14:02:20.043-0500,2026-11-25,biweekly,NextEra,30.0,Rewards and Incentives,2040-07-31,,CRS-126
 CRS-2720,BCBS AZ- Run Weekly RAT and REG History Report,Done,Brandon Boshers,Brooke Lesser,2026-11-14T13:01:31.220-0500,2026-11-20,weekly,BCBSAZ,15.0,Onboarding,2040-07-31,,CRS-151
-CRS-2719,BCBSAZ - Monthly Placemat (Member Count) Report,Backlog,Adam Ibrahim,Brooke Lesser,2026-11-14T13:01:25.432-0500,,monthly,BCBSAZ,15.0,Custom,2040-08-29,,CRS-225
-CRS-2718,CareFirst Ops Dashboard refresh,Backlog,Brandon Boshers,Dave Schardt,2026-11-14T13:01:21.623-0500,,monthly,CareFirst,15.0,Custom,2040-09-12,,CRS-320
-CRS-2717,HealthNet - UC ERN Combo Report,Backlog,Adam Ibrahim,Andrew Taylor,2026-11-14T13:01:19.914-0500,,monthly,HealthNet - CA,20.0,Digital Therapeutics,2040-08-16,,CRS-324
-CRS-2716,HealthNet - All PHID - Health Net Metrics (*Internal),Backlog,Adam Ibrahim,Andrew Taylor,2026-11-14T13:01:17.933-0500,,monthly,HealthNet - CA,20.0,Custom,2040-08-11,,CRS-325
+CRS-2719,BCBSAZ - Monthly Placemat (Member Count) Report,Done,Adam Ibrahim,Brooke Lesser,2026-11-14T13:01:25.432-0500,2026-12-14,monthly,BCBSAZ,15.0,Custom,2040-08-29,,CRS-225
+CRS-2718,CareFirst Ops Dashboard refresh,Done,Brandon Boshers,Dave Schardt,2026-11-14T13:01:21.623-0500,2026-12-14,monthly,CareFirst,15.0,Custom,2040-09-12,,CRS-320
+CRS-2717,HealthNet - UC ERN Combo Report,Done,Adam Ibrahim,Andrew Taylor,2026-11-14T13:01:19.914-0500,2026-12-16,monthly,HealthNet - CA,20.0,Digital Therapeutics,2040-08-16,,CRS-324
+CRS-2716,HealthNet - All PHID - Health Net Metrics (*Internal),Done,Adam Ibrahim,Andrew Taylor,2026-11-14T13:01:17.933-0500,2026-12-16,monthly,HealthNet - CA,20.0,Custom,2040-08-11,,CRS-325
 CRS-2715,Carelinx's Identification File Using ADT File from Cigna,Done,Brandon Boshers,Brandon Boshers,2026-11-14T12:00:26.742-0500,2026-11-16,weekly,Lennar,15.0,Custom,2030-12-05,,CRS-963
-CRS-2714,CareFirst - ADR Redemption Report Biweekly Ftp Drop,Backlog,Adam Ibrahim,Adam Ibrahim,2026-11-14T12:00:23.749-0500,,biweekly,,,Rewards and Incentives,2039-02-24,,CRS-1324
-CRS-2713,AutoZone 2026 Monthly Reward Report,Backlog,Brandon Boshers,Christy Wilson,2026-11-14T09:54:55.713-0500,,monthly,AutoZone,45.0,Rewards and Incentives,2032-05-01,,CRS-1654
+CRS-2714,CareFirst - ADR Redemption Report Biweekly Ftp Drop,Done,Adam Ibrahim,Adam Ibrahim,2026-11-14T12:00:23.749-0500,2026-12-01,biweekly,,30.0,Rewards and Incentives,2039-02-24,,CRS-1324
+CRS-2713,AutoZone 2026 Monthly Reward Report,Done,Christy Wilson,Christy Wilson,2026-11-14T09:54:55.713-0500,2026-12-15,monthly,AutoZone,45.0,Rewards and Incentives,2032-05-01,,CRS-1654
 CRS-2712,BCBS AZ- Sundt strong DPR - Weekly,Done,Brandon Boshers,Brooke Lesser,2026-11-14T09:54:52.528-0500,2026-11-20,weekly,BCBSAZ,15.0,Rewards and Incentives,2027-07-02,,CRS-2024
 CRS-2711,DC Heart Walk List ,Done,Brandon Boshers,Carl Veenendaal,2026-11-13T13:26:18.547-0500,2026-11-16,one-time,CareFirst,120.0,Rewards and Incentives,,Rush,
 CRS-2710,Paramount Detail Points Report - Member Level,Done,Dave Schardt,Dave Schardt,2026-11-12T09:00:51.183-0500,2026-11-16,monthly,Paramount / Pro Medica,30.0,Rewards and Incentives,2030-07-15,,CRS-78
-CRS-2709,SSM Health points earned by Ministry Name Monthly report,Backlog,Brandon Boshers,Shylah Negovan,2026-11-12T09:00:18.323-0500,,monthly,SSM,15.0,Rewards and Incentives,2027-02-01,,CRS-1241
+CRS-2709,SSM Health points earned by Ministry Name Monthly report,Done,Brandon Boshers,Shylah Negovan,2026-11-12T09:00:18.323-0500,2026-12-10,monthly,SSM,15.0,Rewards and Incentives,2027-02-01,,CRS-1241
 CRS-2708,2026  Rehlko Medical Plan File Member Level File - December 10th Delivery,Done,Brandon Boshers,Kristina Viola,2026-11-11T12:53:57.635-0500,2026-11-16,one-time,RehlKo,45.0,Rewards and Incentives,2040-07-31,,
-CRS-2707,Parsons - Rewards Completion Report,Backlog,Dave Schardt,Dave Schardt,2026-11-11T09:03:57.626-0500,,monthly,Parsons,15.0,Rewards and Incentives,2040-07-16,,CRS-132
-CRS-2706,"AEP Coaching Member Count, MAU, & Member Roster",Backlog,Adam Ibrahim,Christy Wilson,2026-11-11T09:03:46.700-0500,,monthly,AEP,15.0,Digital Engagement,2040-08-31,,CRS-226
-CRS-2705,USI - Coaching Member Counts & MAU,Backlog,Adam Ibrahim,Kathleen MacAllister,2026-11-11T09:03:43.883-0500,,monthly,USI,15.0,Digital Engagement,2040-08-31,,CRS-227
-CRS-2704,Trelleborg - 2026 Medical Plan Rewards Program,Backlog,Adam Ibrahim,Marynda Eich,2026-11-11T09:03:30.027-0500,,biweekly,Trelleborg,30.0,Rewards and Incentives,2040-12-31,,CRS-956
+CRS-2707,Parsons - Rewards Completion Report-Hard Date,Done,Dave Schardt,Dave Schardt,2026-11-11T09:03:57.626-0500,2026-12-03,monthly,Parsons,30.0,Rewards and Incentives,2040-07-16,,CRS-132
+CRS-2706,"AEP Coaching Member Count, MAU, & Member Roster",Done,Adam Ibrahim,Christy Wilson,2026-11-11T09:03:46.700-0500,2026-12-14,monthly,AEP,15.0,Digital Engagement,2040-08-31,,CRS-226
+CRS-2705,USI - Coaching Member Counts & MAU,Done,Adam Ibrahim,Kathleen MacAllister,2026-11-11T09:03:43.883-0500,2026-12-14,monthly,USI,15.0,Digital Engagement,2040-08-31,,CRS-227
+CRS-2704,Trelleborg - 2026 Medical Plan Rewards Program,Done,Adam Ibrahim,Marynda Eich,2026-11-11T09:03:30.027-0500,2026-12-03,biweekly,Trelleborg,30.0,Rewards and Incentives,2040-12-31,,CRS-956
 CRS-2703,CareFirst PG Weekly Update,Done,Dave Schardt,Dave Schardt,2026-11-11T09:03:20.303-0500,2026-11-17,weekly,CareFirst,120.0,PG,2027-04-19,,CRS-2571
-CRS-2702,Delta Division by Department Summary,Backlog,Dave Schardt,Dave Schardt,2026-11-10T18:06:17.691-0500,,monthly,Delta,30.0,Digital Engagement,2030-07-15,,CRS-74
-CRS-2701,Delta Air DHR and DWR Rewards Report,Backlog,Dave Schardt,Dave Schardt,2026-11-10T17:07:04.956-0500,,monthly,Delta,30.0,Rewards and Incentives,2030-07-15,,CRS-75
-CRS-2700,Delta Air DHR and DWR Activity Report,Backlog,Dave Schardt,Dave Schardt,2026-11-10T17:07:03.282-0500,,monthly,Delta,20.0,Digital Engagement,2030-07-15,,CRS-76
-CRS-2699,Delta DWR Redemptions Reporting,Backlog,Dave Schardt,Dave Schardt,2026-11-10T17:07:01.502-0500,,monthly,Delta,30.0,Digital Engagement,2030-07-15,,CRS-77
+CRS-2702,Delta Division by Department Summary,Done,Dave Schardt,Dave Schardt,2026-11-10T18:06:17.691-0500,2026-12-07,monthly,Delta,30.0,Digital Engagement,2030-07-15,,CRS-74
+CRS-2701,Delta Air DHR and DWR Rewards Report,Done,Dave Schardt,Dave Schardt,2026-11-10T17:07:04.956-0500,2026-12-07,monthly,Delta,30.0,Rewards and Incentives,2030-07-15,,CRS-75
+CRS-2700,Delta Air DHR and DWR Activity Report,Done,Dave Schardt,Dave Schardt,2026-11-10T17:07:03.282-0500,2026-12-07,monthly,Delta,20.0,Digital Engagement,2030-07-15,,CRS-76
+CRS-2699,Delta DWR Redemptions Reporting,Done,Dave Schardt,Dave Schardt,2026-11-10T17:07:01.502-0500,2026-12-07,monthly,Delta,30.0,Digital Engagement,2030-07-15,,CRS-77
 CRS-2698,CareFirst Weekly Claims,Done,Dave Schardt,Dave Schardt,2026-11-10T17:06:58.222-0500,2026-11-17,weekly,CareFirst,10.0,Billing,2026-11-17,,CRS-82
-CRS-2697,CareFirst Billing - CFA Send,Backlog,Dave Schardt,Dave Schardt,2026-11-10T17:05:24.371-0500,,monthly,CareFirst,15.0,Billing,2039-07-11,,CRS-92
-CRS-2696,Kohler- Monthly Medical Plan File,Backlog,Brandon Boshers,Marynda Eich,2026-11-10T17:05:21.579-0500,,monthly,Kohler,30.0,Rewards and Incentives,2040-07-31,,CRS-122
-CRS-2695,Kohler- Monthly Reporting By Cohort table,Backlog,Brandon Boshers,Marynda Eich,2026-11-10T17:05:19.548-0500,,monthly,Kohler,45.0,Digital Engagement,2040-07-31,,CRS-123
-CRS-2694,Delta - No Rewards MAU,Backlog,Dave Schardt,Dave Schardt,2026-11-10T15:03:24.131-0500,,monthly,Delta,30.0,Digital Engagement,2040-07-16,,CRS-129
-CRS-2693,Delta - MAU send KS/AL,Backlog,Dave Schardt,Dave Schardt,2026-11-10T14:02:22.982-0500,,monthly,Delta,10.0,Digital Engagement,2040-07-16,,CRS-130
-CRS-2692,Wellstar- 2025 Wellstar Program Report,Backlog,Brandon Boshers,Andrea Chait,2026-11-10T14:02:14.901-0500,,monthly,Wellstar,30.0,Rewards and Incentives,2040-07-31,,CRS-145
+CRS-2697,CareFirst Billing - CFA Send,Done,Dave Schardt,Dave Schardt,2026-11-10T17:05:24.371-0500,2026-12-07,monthly,CareFirst,15.0,Billing,2039-07-11,,CRS-92
+CRS-2696,Kohler- Monthly Medical Plan File,Done,Brandon Boshers,Marynda Eich,2026-11-10T17:05:21.579-0500,2026-12-07,monthly,Kohler,30.0,Rewards and Incentives,2040-07-31,,CRS-122
+CRS-2695,Kohler- Monthly Reporting By Cohort table,Done,Brandon Boshers,Marynda Eich,2026-11-10T17:05:19.548-0500,2026-12-07,monthly,Kohler,45.0,Digital Engagement,2040-07-31,,CRS-123
+CRS-2694,Delta - No Rewards MAU,Done,Dave Schardt,Dave Schardt,2026-11-10T15:03:24.131-0500,2026-12-07,monthly,Delta,30.0,Digital Engagement,2040-07-16,,CRS-129
+CRS-2693,Delta - MAU send KS/AL,Cancelled,Dave Schardt,Dave Schardt,2026-11-10T14:02:22.982-0500,,monthly,Delta,10.0,Digital Engagement,2040-07-16,,CRS-130
+CRS-2692,Wellstar- 2025 Wellstar Program Report,Done,Brandon Boshers,Andrea Chait,2026-11-10T14:02:14.901-0500,2026-12-10,monthly,Wellstar,30.0,Rewards and Incentives,2040-07-31,,CRS-145
 CRS-2691,Weekly Coaching Progress,Done,Brandon Boshers,Craig Petty,2026-11-10T13:01:24.596-0500,2026-11-17,weekly,SHBP,160.0,Coaching,2040-07-31,,CRS-150
-CRS-2690,ENSEMBLE LIVE WELL REWARDS - Monthly File,Backlog,Brandon Boshers,Kathleen MacAllister,2026-11-10T10:59:23.875-0500,,monthly,Ensemble Health,30.0,Rewards and Incentives,2030-12-10,,CRS-850
+CRS-2690,ENSEMBLE LIVE WELL REWARDS - Monthly File,Done,Brandon Boshers,Kathleen MacAllister,2026-11-10T10:59:23.875-0500,2026-12-11,monthly,Ensemble Health,30.0,Rewards and Incentives,2026-12-10,,CRS-850
 CRS-2689,CareFirst WDM Weekly Billing Counts,Done,Dave Schardt,Dave Schardt,2026-11-10T10:59:19.131-0500,2026-11-16,weekly,CareFirst,30.0,Coaching,2026-12-28,,CRS-1443
 CRS-2688,Loews Weekly Custom Report,Done,Brandon Boshers,Luke Staebell,2026-11-10T09:58:22.551-0500,2026-11-17,weekly,Loews Hotels,300.0,Rewards and Incentives,2027-01-05,,CRS-1827
-CRS-2687,Carefirst - Monthly ADR Rewards Invoicing ,Backlog,Adam Ibrahim,Adam Ibrahim,2026-11-10T09:58:20.006-0500,,monthly,CareFirst,220.0,Rewards and Incentives,2038-07-28,,CRS-2023
+CRS-2687,Carefirst - Monthly ADR Rewards Invoicing ,Done,Adam Ibrahim,Adam Ibrahim,2026-11-10T09:58:20.006-0500,2026-12-09,monthly,CareFirst,220.0,Rewards and Incentives,2038-07-28,,CRS-2023
 CRS-2686,CareFirst- Historical Scaleback Billing Information,Done,Scott Mann,Scott Mann,2026-11-09T12:24:30.724-0500,2026-11-10,one-time,,120.0,Billing,,Rush,
 CRS-2685,Need Members from this list to be provided credit for platform activity,Done,Brandon Boshers,Andrew Taylor,2026-11-09T12:23:03.898-0500,2026-11-12,one-time,Heidelberg,135.0,Rewards and Incentives,,Rush,
 CRS-2684,CareFirst- Final Navy Program ,Done,Brandon Boshers,Carl Veenendaal,2026-11-09T09:42:16.317-0500,2026-11-09,one-time,CareFirst,30.0,Rewards and Incentives,,Rush,
 CRS-2683,SHBP- Real Age Completion Test,Done,Brandon Boshers,Brandeus Davis,2026-11-07T19:24:45.410-0500,2026-11-16,weekly,SHBP,25.0,Onboarding,2040-07-31,,CRS-65
 CRS-2682,CareFirst Weekly Claims,Done,Dave Schardt,Dave Schardt,2026-11-07T19:24:39.282-0500,2026-11-10,weekly,CareFirst,10.0,Billing,2036-07-15,,CRS-82
-CRS-2681,CareFirst - Acquisition Emails - Monthly,Backlog,Adam Ibrahim,Brook Baldwin,2026-11-07T18:00:36.405-0500,,monthly,CareFirst,30.0,Marketing,2040-07-19,,CRS-163
+CRS-2681,CareFirst - Acquisition Emails - Monthly,Done,Adam Ibrahim,Brook Baldwin,2026-11-07T18:00:36.405-0500,2026-12-03,monthly,CareFirst,30.0,Marketing,2040-07-19,,CRS-163
 CRS-2680,Carelinx's Identification File Using ADT File from Cigna,Done,Brandon Boshers,Brandon Boshers,2026-11-07T15:20:37.776-0500,2026-11-12,weekly,Lennar,15.0,Custom,2030-12-05,,CRS-963
 CRS-2679,Carelinx's Identification File Using ADT File from Cigna,Done,Brandon Boshers,Brandon Boshers,2026-11-07T12:17:34.447-0500,2026-11-12,weekly,Lennar,15.0,Custom,2030-12-05,,CRS-963
 CRS-2678,Navy Federal GUID Add to File,Done,Dave Schardt,Carl Veenendaal,2026-11-06T12:43:51.832-0500,2026-11-06,one-time,CareFirst,20.0,Rewards and Incentives,,Rush,
-CRS-2677,Lennar- GLP 1 Dashboard Bi Monthly,Backlog,Brandon Boshers,Marynda Eich,2026-11-06T09:00:46.595-0500,,monthly,Lennar,120.0,Advocacy,2040-07-31,,CRS-142
+CRS-2677,Lennar- GLP 1 Dashboard Bi Monthly,Done,Brandon Boshers,Marynda Eich,2026-11-06T09:00:46.595-0500,2026-12-08,monthly,Lennar,120.0,Advocacy,2040-07-31,,CRS-142
 CRS-2676,BCBS AZ- Run Weekly RAT and REG History Report,Done,Brandon Boshers,Brooke Lesser,2026-11-06T09:00:42.412-0500,2026-11-13,weekly,BCBSAZ,15.0,Onboarding,2040-07-31,,CRS-151
-CRS-2675,CareFirst Billing - Biometrics,Backlog,Dave Schardt,Dave Schardt,2026-11-06T09:00:28.843-0500,,monthly,CareFirst,,Billing,2040-08-01,,CRS-363
+CRS-2675,CareFirst Billing - Biometrics,Done,Dave Schardt,Dave Schardt,2026-11-06T09:00:28.843-0500,2026-12-04,monthly,CareFirst,480.0,Billing,2040-08-01,,CRS-363
 CRS-2674,CareFirst - Medstar Bi-Weekly RAT Extract,Done,Brandon Boshers,Carl Veenendaal,2026-11-06T09:00:24.155-0500,2026-11-20,biweekly,CareFirst,15.0,Digital Engagement,2035-12-14,,CRS-914
-CRS-2673,CareFirst Billing File updates,Backlog,Dave Schardt,Dave Schardt,2026-11-06T09:00:17.494-0500,,monthly,CareFirst,60.0,Billing,2030-04-05,,CRS-1540
+CRS-2673,CareFirst Billing File updates,Done,Dave Schardt,Dave Schardt,2026-11-06T09:00:17.494-0500,2026-12-05,monthly,CareFirst,60.0,Billing,2030-04-05,,CRS-1540
 CRS-2672,BCBS AZ- Sundt strong DPR - Weekly,Done,Brandon Boshers,Brooke Lesser,2026-11-06T09:00:13.454-0500,2026-11-13,weekly,BCBSAZ,15.0,Rewards and Incentives,2027-07-02,,CRS-2024
 CRS-2671,CLONE - SSM Health member level detail for all who have earned at least 100 points so far,Done,Brandon Boshers,Shylah Negovan,2026-11-05T14:52:27.381-0500,2026-11-16,one-time,SSM,120.0,Rewards and Incentives,,Rush,
 CRS-2670,Please pull counts for Omada Personalized rewards,Done,Brandon Boshers,Marynda Eich,2026-11-04T14:34:02.991-0500,2026-11-16,one-time,Kohler,180.0,Custom,,"business-form, business-form-97",
-CRS-2669,CareFirst- Smart Dollar and Ovia Billing Report,Backlog,Dave Schardt,Dave Schardt,2026-11-04T09:01:21.956-0500,,monthly,Client Not Listed,60.0,Billing,2036-07-15,,CRS-81
-CRS-2668,CareFirst Billing - Ovia,Backlog,Dave Schardt,Dave Schardt,2026-11-04T09:01:19.375-0500,,monthly,CareFirst,60.0,Billing,2036-07-15,,CRS-84
-CRS-2667,Koch Monthly Steps for Health Report,Backlog,Brandon Boshers,Molly Whalen,2026-11-04T09:01:05.360-0500,,monthly,Koch,45.0,Rewards and Incentives,2040-07-31,,CRS-134
-CRS-2666,Lennar Biweekly GLP1 Marketing Email - Temp Custom Process,Backlog,Brandon Boshers,Marynda Eich,2026-11-04T09:01:03.428-0500,,monthly,Lennar,120.0,Advocacy,2040-07-31,,CRS-136
-CRS-2665,CareFirst Billing - Omada,Backlog,Dave Schardt,Dave Schardt,2026-11-04T09:00:52.663-0500,,monthly,CareFirst,60.0,Billing,2040-08-13,,CRS-219
-CRS-2664,CareFirst WDM Billing,Backlog,Dave Schardt,Dave Schardt,2026-11-04T09:00:47.420-0500,,monthly,CareFirst,60.0,Billing,2040-08-27,,CRS-274
-CRS-2663,Cencora (Amerisource Bergen prior) Challenge (Location) Report,Backlog,Dave Schardt,Dave Schardt,2026-11-04T09:00:39.555-0500,,monthly,Cencora,30.0,Challenges,2037-08-14,,CRS-362
-CRS-2662,CareFirst - Monthly Omada file transfer,Backlog,Dave Schardt,Dave Schardt,2026-11-04T09:00:34.910-0500,,monthly,CareFirst,30.0,Digital Therapeutics,2028-10-02,,CRS-679
+CRS-2669,CareFirst- Smart Dollar and Ovia Billing Report,Done,Dave Schardt,Dave Schardt,2026-11-04T09:01:21.956-0500,2026-12-02,monthly,Client Not Listed,60.0,Billing,2036-07-15,,CRS-81
+CRS-2668,CareFirst Billing - Ovia,Done,Dave Schardt,Dave Schardt,2026-11-04T09:01:19.375-0500,2026-12-02,monthly,CareFirst,60.0,Billing,2036-07-15,,CRS-84
+CRS-2667,Koch Monthly Steps for Health Report,Done,Brandon Boshers,Molly Whalen,2026-11-04T09:01:05.360-0500,2026-11-30,monthly,Koch,45.0,Rewards and Incentives,2040-07-31,,CRS-134
+CRS-2666,Lennar Biweekly GLP1 Marketing Email - Temp Custom Process,Done,Brandon Boshers,Marynda Eich,2026-11-04T09:01:03.428-0500,2026-12-07,monthly,Lennar,120.0,Advocacy,2040-07-31,,CRS-136
+CRS-2665,CareFirst Billing - Omada,Done,Dave Schardt,Dave Schardt,2026-11-04T09:00:52.663-0500,2026-12-02,monthly,CareFirst,60.0,Billing,2040-08-13,,CRS-219
+CRS-2664,CareFirst WDM Billing,Done,Dave Schardt,Dave Schardt,2026-11-04T09:00:47.420-0500,2026-12-02,monthly,CareFirst,60.0,Billing,2040-08-27,,CRS-274
+CRS-2663,Cencora (Amerisource Bergen prior) Challenge (Location) Report,Done,Dave Schardt,Dave Schardt,2026-11-04T09:00:39.555-0500,2026-12-07,monthly,Cencora,30.0,Challenges,2037-08-14,,CRS-362
+CRS-2662,CareFirst - Monthly Omada file transfer,Done,Dave Schardt,Dave Schardt,2026-11-04T09:00:34.910-0500,2026-12-03,monthly,CareFirst,30.0,Digital Therapeutics,2028-10-02,,CRS-679
 CRS-2661,CareFirst WDM Weekly Billing Counts,Done,Dave Schardt,Dave Schardt,2026-11-04T09:00:21.084-0500,2026-11-09,weekly,CareFirst,30.0,Coaching,2026-12-28,,CRS-1443
 CRS-2660,CareFirst PG Weekly Update,Done,Dave Schardt,Dave Schardt,2026-11-04T09:00:12.732-0500,2026-11-10,weekly,CareFirst,120.0,PG,2027-04-19,,CRS-2571
 CRS-2659,Parsons - End of year OE for Payroll,Done,Dave Schardt,Dave Schardt,2026-11-03T16:42:21.590-0500,2026-11-04,one-time,,75.0,Custom,,Rush,
 CRS-2658,Niagara Monthly- Walmart Redemption Report,Done,Brandon Boshers,Luke Staebell,2026-11-03T09:33:09.593-0500,2026-11-13,one-time,Niagara Bottling Company,90.0,Custom,,Rush,
 CRS-2657,SHBP- Real Age Completion Test,Done,Brandon Boshers,Brandeus Davis,2026-11-03T09:01:00.790-0500,2026-11-06,weekly,SHBP,25.0,Onboarding,2040-07-31,,CRS-65
-CRS-2656,SHBP- Monthly Billing Deliverables,Backlog,Brandon Boshers,Brandon Boshers,2026-11-03T09:00:50.544-0500,,monthly,SHBP,780.0,Billing,2040-07-31,,CRS-120
+CRS-2656,SHBP- Monthly Billing Deliverables,Done,Brandon Boshers,Brandon Boshers,2026-11-03T09:00:50.544-0500,2026-12-01,monthly,SHBP,780.0,Billing,2040-07-31,,CRS-120
 CRS-2655,Weekly Coaching Progress,Done,Brandon Boshers,Craig Petty,2026-11-03T09:00:39.817-0500,2026-11-09,weekly,SHBP,160.0,Coaching,2040-07-31,,CRS-150
 CRS-2654,CareFirst - Care Management Forecast,Done,Adam Ibrahim,Adam Ibrahim,2026-11-03T09:00:33.339-0500,2026-11-17,biweekly,CareFirst,20.0,Care Management,2040-07-26,,CRS-162
-CRS-2653,"CareFirst - ERN Monthly Billing (DPP, WL, ME)",Backlog,Adam Ibrahim,Adam Ibrahim,2026-11-03T09:00:29.002-0500,,monthly,CareFirst,150.0,Billing,2040-08-22,,CRS-222
+CRS-2653,"CareFirst - ERN Monthly Billing (DPP, WL, ME)",Done,Adam Ibrahim,Adam Ibrahim,2026-11-03T09:00:29.002-0500,2026-12-03,monthly,CareFirst,150.0,Billing,2040-08-22,,CRS-222
 CRS-2652,Loews Weekly Custom Report,Done,Brandon Boshers,Luke Staebell,2026-11-03T09:00:10.614-0500,2026-11-09,weekly,Loews Hotels,300.0,Rewards and Incentives,2027-01-05,,CRS-1827
 CRS-2651,BCBS AZ- Run Weekly RAT and REG History Report,Done,Brandon Boshers,Brooke Lesser,2026-11-02T09:00:36.971-0500,2026-11-06,weekly,BCBSAZ,15.0,Onboarding,2040-07-31,,CRS-151
 CRS-2650,Carelinx's Identification File Using ADT File from Cigna,Done,Brandon Boshers,Brandon Boshers,2026-11-02T09:00:20.251-0500,2026-11-06,weekly,Lennar,15.0,Custom,2030-12-05,,CRS-963
 CRS-2649,BCBS AZ- Sundt strong DPR - Weekly,Done,Brandon Boshers,Brooke Lesser,2026-11-02T09:00:11.467-0500,2026-11-06,weekly,BCBSAZ,15.0,Rewards and Incentives,2027-07-02,,CRS-2024
-CRS-2648,CareFirst Monthly PG's (RealAge and Coaching),Backlog,Dave Schardt,Dave Schardt,2026-10-31T09:00:45.650-0400,,monthly,CareFirst,60.0,Digital Engagement,2036-07-15,,CRS-90
+CRS-2648,CareFirst Monthly PG's (RealAge and Coaching),Done,Dave Schardt,Dave Schardt,2026-10-31T09:00:45.650-0400,2026-12-01,monthly,CareFirst,60.0,Digital Engagement,2036-07-15,,CRS-90
 CRS-2647,CareFirst Weekly Claims,Done,Dave Schardt,Dave Schardt,2026-10-30T17:50:16.155-0400,2026-11-06,weekly,CareFirst,10.0,Billing,2036-07-15,,CRS-82
-CRS-2646,CareFirst Ovia Incentive Tracking File,Backlog,Dave Schardt,Dave Schardt,2026-10-30T17:50:12.626-0400,,monthly,CareFirst,30.0,Digital Engagement,2036-07-15,,CRS-89
+CRS-2646,CareFirst Ovia Incentive Tracking File,Done,Dave Schardt,Dave Schardt,2026-10-30T17:50:12.626-0400,2026-12-01,monthly,CareFirst,30.0,Digital Engagement,2036-07-15,,CRS-89
 CRS-2645,Next Era- Wellness Summary - BiWeekly Custom Extract,Done,Brandon Boshers,Neely Niemann,2026-10-30T17:50:07.432-0400,2026-11-12,biweekly,NextEra,30.0,Rewards and Incentives,2040-07-31,,CRS-126
 CRS-2644,CareFirst - ADR Redemption Report Biweekly Ftp Drop,Done,Adam Ibrahim,Adam Ibrahim,2026-10-30T09:11:28.268-0400,2026-11-13,biweekly,,30.0,Rewards and Incentives,2039-02-24,,CRS-1324
 CRS-2643,"Transamerica: compare ""Insured_Flag"" and ""HSA-eligible"" members",Cancelled,Scott Mann,Andrea Chait,2026-10-29T17:33:34.517-0400,,one-time,Transamerica,,Digital Engagement,,"business-form, business-form-97",
@@ -122,7 +245,7 @@ CRS-2638,Monthly Weight Extract,Done,Brandon Boshers,Marynda Eich,2026-10-27T11:
 CRS-2637,Weekly Coaching Progress,Done,Brandon Boshers,Craig Petty,2026-10-27T09:24:35.612-0400,2026-11-02,weekly,SHBP,160.0,Coaching,2040-07-31,,CRS-150
 CRS-2636,Carelinx's Identification File Using ADT File from Cigna,Done,Brandon Boshers,Brandon Boshers,2026-10-27T09:24:08.728-0400,2026-11-02,weekly,Lennar,15.0,Custom,2030-12-05,,CRS-963
 CRS-2635,CareFirst WDM Weekly Billing Counts,Done,Dave Schardt,Dave Schardt,2026-10-27T09:24:05.036-0400,2026-11-03,weekly,CareFirst,30.0,Coaching,2026-12-28,,CRS-1443
-CRS-2634,BCI Refire Error 5.1.26 - Update and Evaluate Loss,Backlog,Brandon Boshers,Andrew Taylor,2026-10-27T09:24:00.336-0400,,monthly,BCI,360.0,Rewards and Incentives,2027-01-14,,CRS-1744
+CRS-2634,BCI Refire Error 5.1.26 - Update and Evaluate Loss,Done,Brandon Boshers,Andrew Taylor,2026-10-27T09:24:00.336-0400,2026-11-25,monthly,BCI,360.0,Rewards and Incentives,2027-01-14,,CRS-1744
 CRS-2633,Loews Weekly Custom Report,Done,Brandon Boshers,Luke Staebell,2026-10-27T09:23:58.326-0400,2026-11-02,weekly,Loews Hotels,300.0,Rewards and Incentives,2027-01-05,,CRS-1827
 CRS-2632,CareFirst PG Weekly Update,Done,Dave Schardt,Dave Schardt,2026-10-27T09:23:54.203-0400,2026-11-03,weekly,CareFirst,30.0,PG,2027-04-19,,CRS-2571
 CRS-2631,CareFirst - Care Management December Acquisition Email,Backlog,Adam Ibrahim,Brook Baldwin,2026-10-26T13:29:11.649-0400,,one-time,CareFirst,,Marketing,,"business-form, business-form-97",
@@ -130,20 +253,20 @@ CRS-2630,CareFirst - Care Management November Acquisition Email,Done,Adam Ibrahi
 CRS-2629,CareFirst - Care Management December SMS Extract,Backlog,Adam Ibrahim,Brook Baldwin,2026-10-26T13:26:18.221-0400,,one-time,CareFirst,,Marketing,,"business-form, business-form-97",
 CRS-2628,CareFirst - Care Management November SMS Extract,Done,Adam Ibrahim,Brook Baldwin,2026-10-26T13:24:51.329-0400,2026-11-17,one-time,CareFirst,60.0,Marketing,,"business-form, business-form-97",
 CRS-2627,CareFirst - Care Management December In-App Messaging Extract,Backlog,Adam Ibrahim,Brook Baldwin,2026-10-26T13:22:30.519-0400,,one-time,CareFirst,,Marketing,,"business-form, business-form-97",
-CRS-2626,CareFirst - Care Management November In-App Messaging Extract,Backlog,Adam Ibrahim,Brook Baldwin,2026-10-26T13:20:18.146-0400,,one-time,CareFirst,,Marketing,,"business-form, business-form-97",
+CRS-2626,CareFirst - Care Management November In-App Messaging Extract,Done,Adam Ibrahim,Brook Baldwin,2026-10-26T13:20:18.146-0400,2026-11-23,one-time,CareFirst,60.0,Marketing,,"business-form, business-form-97",
 CRS-2625,Kohler - 2026 Marketing List for Medical Plan Program,Done,Brandon Boshers,Michelle Butler,2026-10-26T09:47:57.953-0400,2026-10-27,one-time,Kohler,240.0,Rewards and Incentives,,Rush,
 CRS-2624,SHBP- Real Age Completion Test,Done,Brandon Boshers,Brandeus Davis,2026-10-24T23:17:57.099-0400,2026-11-02,weekly,SHBP,25.0,Onboarding,2040-07-31,,CRS-65
 CRS-2623,CareFirst Weekly Claims,Done,Dave Schardt,Dave Schardt,2026-10-24T21:15:40.549-0400,2026-10-30,weekly,CareFirst,10.0,Billing,2036-07-15,,CRS-82
 CRS-2622,Lennar Biweekly GLP1 Marketing Email - Temp Custom Process,Done,Brandon Boshers,Marynda Eich,2026-10-24T20:14:41.357-0400,2026-11-16,monthly,Lennar,120.0,Advocacy,2040-07-31,,CRS-137
 CRS-2621,BCBS AZ- Run Weekly RAT and REG History Report,Done,Brandon Boshers,Brooke Lesser,2026-10-24T19:51:46.399-0400,2026-11-02,weekly,BCBSAZ,15.0,Onboarding,2040-07-31,,CRS-151
 CRS-2620,CareFirst - Medstar Bi-Weekly RAT Extract,Done,Brandon Boshers,Carl Veenendaal,2026-10-24T15:56:51.945-0400,2026-11-06,biweekly,CareFirst,15.0,Digital Engagement,2035-12-14,,CRS-914
-CRS-2619,CareFirst - IDS Mailing Campaign for Care Management,Backlog,Adam Ibrahim,Brook Baldwin,2026-10-24T12:06:39.262-0400,,monthly,CareFirst,,Care Management,2042-01-14,,CRS-1155
-CRS-2618,CareFirst - IDS Mailing Campaign for Care Management,Backlog,Adam Ibrahim,Brook Baldwin,2026-10-24T09:03:41.216-0400,,monthly,CareFirst,,Care Management,2042-01-14,,CRS-1155
+CRS-2619,CareFirst - IDS Mailing Campaign for Care Management,Done,Adam Ibrahim,Brook Baldwin,2026-10-24T12:06:39.262-0400,2026-12-01,monthly,CareFirst,45.0,Care Management,2042-01-14,,CRS-1155
+CRS-2618,CareFirst - IDS Mailing Campaign for Care Management,Done,Adam Ibrahim,Brook Baldwin,2026-10-24T09:03:41.216-0400,2026-12-01,monthly,CareFirst,45.0,Care Management,2042-01-14,,CRS-1155
 CRS-2617,BCBS AZ- Sundt strong DPR - Weekly,Done,Brandon Boshers,Brooke Lesser,2026-10-24T09:03:35.095-0400,2026-11-02,weekly,BCBSAZ,15.0,Rewards and Incentives,2027-07-02,,CRS-2024
 CRS-2616,LAFRA: utilization by Wellhub gym,Done,Brandon Boshers,Andrea Chait,2026-10-23T14:31:15.071-0400,2026-11-06,one-time,LAFRA,120.0,Fitness,,"business-form, business-form-97",
-CRS-2615,"CareFirst Billing - Admin. Services, CTQ, SD and CFA",Backlog,Dave Schardt,Dave Schardt,2026-10-22T09:00:51.247-0400,,monthly,CareFirst,180.0,Billing,2036-07-15,,CRS-86
-CRS-2614,CF Coaching Outreach Frequency Attempts,In Progress,Dave Schardt,Dave Schardt,2026-10-22T09:00:10.649-0400,,quarterly,,,PG,2031-11-10,,CRS-2609
-CRS-2613,CLONE - 2026  Rehlko Medical Plan File Member Level File - December 10th Delivery,Backlog,Brandon Boshers,Kristina Viola,2026-10-22T08:43:43.220-0400,2026-10-02,one-time,RehlKo,45.0,Rewards and Incentives,2040-07-31,,
+CRS-2615,"CareFirst Billing - Admin. Services, CTQ, SD and CFA",Done,Dave Schardt,Dave Schardt,2026-10-22T09:00:51.247-0400,2026-12-01,monthly,CareFirst,240.0,Billing,2036-07-15,,CRS-86
+CRS-2614,CF Coaching Outreach Frequency Attempts,In Progress,Dave Schardt,Dave Schardt,2026-10-22T09:00:10.649-0400,,quarterly,,360.0,PG,2031-11-10,,CRS-2609
+CRS-2613,CLONE - 2026  Rehlko Medical Plan File Member Level File - December 10th Delivery,Done,Brandon Boshers,Kristina Viola,2026-10-22T08:43:43.220-0400,2026-12-09,one-time,RehlKo,30.0,Rewards and Incentives,2040-07-31,,
 CRS-2612,CareFirst Omada Participant reporting,Done,Dave Schardt,Dave Schardt,2026-10-21T14:37:40.831-0400,2026-10-26,one-time,,120.0,Digital Therapeutics,,Rush,
 CRS-2611,CF House QR Code for Heart Walk WellBeing Points,Done,Brandon Boshers,Carl Veenendaal,2026-10-21T13:24:46.315-0400,2026-10-23,one-time,CareFirst,90.0,Rewards and Incentives,,Rush,
 CRS-2610,CLONE - HealthNet OR- CTQ OR Enrollment Data,Done,Adam Ibrahim,Andrew Taylor,2026-10-21T11:59:36.921-0400,2026-10-23,one-time,HealthNet - OR,180.0,Digital Therapeutics,,Rush,
@@ -161,7 +284,7 @@ CRS-2598,HealthNet - UC ERN Combo Report,Done,Adam Ibrahim,Andrew Taylor,2026-10
 CRS-2597,HealthNet - All PHID - Health Net Metrics (*Internal),Done,Adam Ibrahim,Andrew Taylor,2026-10-20T09:00:46.055-0400,2026-11-13,monthly,HealthNet - CA,20.0,Custom,2040-08-11,,CRS-325
 CRS-2596,Health Net CA - University of CA ERN Combo (Quarterly),Backlog,Adam Ibrahim,Andrew Taylor,2026-10-20T09:00:43.918-0400,,quarterly,HealthNet - CA,,Digital Therapeutics,2040-08-15,,CRS-327
 CRS-2595,HealthNet - CA Reg Member Enrollments (Canopy BOB Reporting),Backlog,Adam Ibrahim,Andrew Taylor,2026-10-20T09:00:42.105-0400,,quarterly,HealthNet - CA,30.0,Digital Engagement,2040-08-15,,CRS-328
-CRS-2594,CareFirst - Care Management Billing File Review Process,Backlog,Adam Ibrahim,Adam Ibrahim,2026-10-20T09:00:39.417-0400,,monthly,CareFirst,200.0,Billing,2040-08-17,,CRS-358
+CRS-2594,CareFirst - Care Management Billing File Review Process,Done,Adam Ibrahim,Adam Ibrahim,2026-10-20T09:00:39.417-0400,2026-12-09,monthly,CareFirst,200.0,Billing,2040-08-17,,CRS-358
 CRS-2593,CareFirst - ADR Redemption Report Biweekly Ftp Drop,Done,Adam Ibrahim,Adam Ibrahim,2026-10-20T09:00:29.272-0400,2026-10-29,biweekly,,120.0,Rewards and Incentives,2039-02-24,,CRS-1324
 CRS-2592,CareFirst WDM Weekly Billing Counts,Done,Dave Schardt,Dave Schardt,2026-10-20T09:00:26.947-0400,2026-10-26,weekly,CareFirst,30.0,Coaching,2026-12-28,,CRS-1443
 CRS-2591,Loews Weekly Custom Report,Done,Brandon Boshers,Luke Staebell,2026-10-20T09:00:21.702-0400,2026-10-26,weekly,Loews Hotels,300.0,Rewards and Incentives,2027-01-05,,CRS-1827
@@ -190,10 +313,10 @@ CRS-2568,CareFirst State of Maryland Survey Response File,Backlog,Dave Schardt,D
 CRS-2567,CareFirst- Baltimore City Public Schools Quarterly PAR Report,Backlog,Brandon Boshers,Dave Schardt,2026-10-15T09:01:23.921-0400,,quarterly,CareFirst,120.0,Coaching,2036-01-01,,CRS-1085
 CRS-2566,CareFirst- State of Maryland Goals and Goal Categories,Backlog,Dave Schardt,Dave Schardt,2026-10-15T09:00:37.710-0400,,quarterly,CareFirst,,Coaching,2030-07-15,,CRS-2083
 CRS-2565,CareFirst- State of Maryland DM Utilization + SLEOLA Quarterly Member lists,Backlog,Dave Schardt,Dave Schardt,2026-10-15T09:00:31.576-0400,,quarterly,CareFirst,60.0,Coaching,2030-07-15,,CRS-2085
-CRS-2564,Emory Holiday Challenge Report - Seasonal Strides,Backlog,Dave Schardt,Amber Goodwin,2026-10-14T17:10:00.304-0400,,one-time,,,Challenges,,,
-CRS-2563,Emory Holiday Challenge Report - Relationship Rejuvenation,Backlog,Dave Schardt,Amber Goodwin,2026-10-14T17:08:10.359-0400,,one-time,,,Challenges,,,
-CRS-2562,Emory Holiday Challenge Report - Give Thanks,Backlog,Dave Schardt,Amber Goodwin,2026-10-14T17:06:52.732-0400,,one-time,,,Challenges,,,
-CRS-2561,Emory Holiday Challenge Report - Relax Your Mind,Backlog,Dave Schardt,Amber Goodwin,2026-10-14T17:06:20.006-0400,,one-time,,,Challenges,,,
+CRS-2564,Emory Holiday Challenge Report - Seasonal Strides,Done,Dave Schardt,Amber Goodwin,2026-10-14T17:10:00.304-0400,2026-12-15,one-time,,45.0,Challenges,,,
+CRS-2563,Emory Holiday Challenge Report - Relationship Rejuvenation,Done,Dave Schardt,Amber Goodwin,2026-10-14T17:08:10.359-0400,2026-12-07,one-time,,30.0,Challenges,,,
+CRS-2562,Emory Holiday Challenge Report - Give Thanks,Done,Dave Schardt,Amber Goodwin,2026-10-14T17:06:52.732-0400,2026-12-01,one-time,,30.0,Challenges,,,
+CRS-2561,Emory Holiday Challenge Report - Relax Your Mind,Done,Dave Schardt,Amber Goodwin,2026-10-14T17:06:20.006-0400,2026-11-23,one-time,,50.0,Challenges,,,
 CRS-2560,"Monthly Summary Reports - UC, CalPers, SFHSS",Done,Brandon Boshers,Andrew Taylor,2026-10-14T09:12:28.996-0400,2026-11-16,monthly,HealthNet - CA,120.0,Coaching,2040-07-31,,CRS-154
 CRS-2559,"Quarterly Summary Reports - LAUSD, SCUSD, SBCUSD",Backlog,Brandon Boshers,Andrew Taylor,2026-10-14T09:12:26.750-0400,,quarterly,HealthNet - CA,120.0,Coaching,2040-07-31,,CRS-157
 CRS-2558,CareFirst - WDM Eligible & Registered Dashboard,Backlog,Adam Ibrahim,Adam Ibrahim,2026-10-14T09:12:23.807-0400,,quarterly,CareFirst,20.0,Custom,2040-07-31,,CRS-164
@@ -255,7 +378,7 @@ CRS-2503,CareFirst Billing File updates,Done,Dave Schardt,Dave Schardt,2026-10-0
 CRS-2502,Loews Weekly Custom Report,Done,Brandon Boshers,Luke Staebell,2026-10-06T09:01:12.866-0400,2026-10-12,weekly,Loews Hotels,300.0,Rewards and Incentives,2027-01-05,,CRS-1827
 CRS-2501,Emory University-Healthcare Social & Community Report 4 of 4,Backlog,Dave Schardt,Amber Goodwin,2026-10-05T22:18:29.590-0400,,one-time,,,Challenges,,,
 CRS-2500,Emory University-Healthcare Social & Community Report 3 of 4,Backlog,Dave Schardt,Amber Goodwin,2026-10-05T22:15:35.840-0400,,one-time,,,Challenges,,,
-CRS-2499,Emory University-Healthcare Social & Community Report 2 of 4,Stakeholder Review,Dave Schardt,Amber Goodwin,2026-10-05T22:09:55.478-0400,,one-time,,240.0,Challenges,,,
+CRS-2499,Emory University-Healthcare Social & Community Report 2 of 4,Done,Dave Schardt,Amber Goodwin,2026-10-05T22:09:55.478-0400,2026-11-23,one-time,,240.0,Challenges,,,
 CRS-2498,Emory University-Healthcare Social & Community Report 1 of 4,Done,Dave Schardt,Amber Goodwin,2026-10-05T22:09:22.379-0400,2026-11-06,one-time,,60.0,Challenges,,,
 CRS-2497,Niagara Monthly- Walmart Redemption Report,Done,Brandon Boshers,Luke Staebell,2026-10-05T18:47:50.614-0400,2026-10-06,one-time,Niagara Bottling Company,90.0,Custom,,Rush,
 CRS-2496,Gwinnett County New Hires by GroupID1,Done,Brandon Boshers,Ginger Maloy,2026-10-05T14:09:12.746-0400,2026-10-08,one-time,Gwinnett County,120.0,Rewards and Incentives,,Rush,
@@ -284,7 +407,7 @@ CRS-2474,CareFirst - Care Management October SMS Extract,Done,Adam Ibrahim,Brook
 CRS-2473,CareFirst - Care Management October In-App Messaging Extract,Done,Adam Ibrahim,Brook Baldwin,2026-09-30T17:13:41.967-0400,2026-10-23,one-time,CareFirst,60.0,Marketing,,"business-form, business-form-97",
 CRS-2472,CareFirst - Q4 2026 Standard Risk RealAge Reminder Email - REGISTERED MEMBER EXTRACT REQUEST,Stakeholder Review,Adam Ibrahim,Brook Baldwin,2026-09-30T17:06:46.339-0400,,one-time,CareFirst,120.0,Marketing,,"business-form, business-form-97",
 CRS-2471,Emory University/Healthcare Sleep & Recovery Reporting 4 of 4,Backlog,Dave Schardt,Amber Goodwin,2026-09-30T16:03:52.608-0400,,one-time,,,Challenges,,Rush,
-CRS-2470,Emory University/Healthcare Sleep & Recovery Reporting 3 of 4,Backlog,Dave Schardt,Amber Goodwin,2026-09-30T15:59:40.690-0400,,one-time,,,Challenges,,Rush,
+CRS-2470,Emory University/Healthcare Sleep & Recovery Reporting 3 of 4,Done,Dave Schardt,Amber Goodwin,2026-09-30T15:59:40.690-0400,2026-12-09,one-time,,60.0,Challenges,,Rush,
 CRS-2469,Emory University/Healthcare Sleep & Recovery Reporting 2 of 4,Done,Dave Schardt,Amber Goodwin,2026-09-30T15:48:13.195-0400,2026-10-02,one-time,,360.0,Challenges,,Rush,
 CRS-2468,Emory University/Healthcare Sleep & Recovery Reporting 1 of 4,Done,Dave Schardt,Amber Goodwin,2026-09-30T15:47:47.014-0400,2026-10-02,one-time,,60.0,Challenges,,Rush,
 CRS-2467,Weekly Coaching Progress,Done,Brandon Boshers,Craig Petty,2026-09-30T09:00:45.159-0400,2026-10-05,weekly,SHBP,160.0,Coaching,2040-07-31,,CRS-150
@@ -335,7 +458,7 @@ CRS-2423,"CareFirst Billing - Admin. Services, CTQ, SD and CFA",Done,Dave Schard
 CRS-2422,Next Era- Wellness Summary - BiWeekly Custom Extract,Done,Brandon Boshers,Neely Niemann,2026-09-18T09:16:52.232-0400,2026-10-01,biweekly,NextEra,30.0,Rewards and Incentives,2040-07-31,,CRS-126
 CRS-2421,Parsons - Rewards Completion Report,Done,Dave Schardt,Dave Schardt,2026-09-18T09:16:48.199-0400,2026-10-06,monthly,Parsons,15.0,Rewards and Incentives,2040-07-16,,CRS-132
 CRS-2420,"CareFirst- Allegany County Commissioners Small Steps, Big Strides",Done,Adam Ibrahim,Carl Veenendaal,2026-09-17T15:50:30.528-0400,2026-09-24,one-time,CareFirst,120.0,Challenges,,Rush,
-CRS-2419,CareFirst Depression Screening PG,In Progress,Dave Schardt,Dave Schardt,2026-09-17T15:19:09.291-0400,,one-time,CareFirst,,PG,,Rush,
+CRS-2419,CareFirst Depression Screening PG,Done,Dave Schardt,Dave Schardt,2026-09-17T15:19:09.291-0400,2026-12-14,one-time,CareFirst,360.0,PG,,Rush,
 CRS-2418,CareFirst New Registered Users Reporting,Done,Dave Schardt,Dave Schardt,2026-09-17T09:01:34.942-0400,2026-10-14,monthly,CareFirst,15.0,Digital Engagement,2036-07-15,,CRS-87
 CRS-2417,CareFirst WDM Ops Dashboard,Done,Dave Schardt,Dave Schardt,2026-09-17T09:01:32.513-0400,2026-10-14,monthly,CareFirst,30.0,Digital Engagement,2036-07-15,,CRS-88
 CRS-2416,CareFirst - CTQ Monthly Reports,Done,Adam Ibrahim,Adam Ibrahim,2026-09-17T09:01:06.025-0400,2026-10-19,monthly,CareFirst,60.0,Digital Therapeutics,2040-08-24,,CRS-315
@@ -343,7 +466,7 @@ CRS-2415,HealthNet - All PHID - Health Net Metrics (*Internal),Done,Adam Ibrahim
 CRS-2414,CareFirst - Care Management Billing File Review Process,Done,Adam Ibrahim,Adam Ibrahim,2026-09-17T09:00:58.062-0400,2026-10-19,monthly,CareFirst,200.0,Billing,2040-08-17,,CRS-358
 CRS-2413,CareFirst Billing - Biometrics,Done,Dave Schardt,Dave Schardt,2026-09-17T09:00:54.494-0400,2026-09-30,monthly,CareFirst,180.0,Billing,2040-08-01,,CRS-363
 CRS-2412,Carefirst - Monthly ADR Rewards Invoicing ,Done,Adam Ibrahim,Adam Ibrahim,2026-09-17T09:00:17.018-0400,2026-10-19,monthly,CareFirst,220.0,Rewards and Incentives,2038-07-28,,CRS-2023
-CRS-2411,CareFirst Top Employers (quaterly report),Backlog,Dave Schardt,Dave Schardt,2026-09-16T09:01:31.105-0400,,quarterly,CareFirst,180.0,Custom,2036-07-15,,CRS-80
+CRS-2411,CareFirst Top Employers (quaterly report),Cancelled,Dave Schardt,Dave Schardt,2026-09-16T09:01:31.105-0400,,quarterly,CareFirst,180.0,Custom,2036-07-15,,CRS-80
 CRS-2410,Monthly Participation Report,Done,Brandon Boshers,Ginger Maloy,2026-09-16T09:01:03.791-0400,2026-10-12,monthly,SOT,240.0,Outcomes,2040-07-31,,CRS-138
 CRS-2409,EMD Millipore- Monthly Non-completers of Biometric Screening and Annual Physical Among Registered Population,Done,Brandon Boshers,Conner Erickson,2026-09-16T09:00:44.156-0400,2026-10-13,monthly,EMD,30.0,Rewards and Incentives,2035-08-01,,CRS-318
 CRS-2408,HealthNet - UC ERN Combo Report,Done,Adam Ibrahim,Andrew Taylor,2026-09-16T09:00:40.800-0400,2026-10-19,monthly,HealthNet - CA,20.0,Digital Therapeutics,2040-08-16,,CRS-324
@@ -353,9 +476,9 @@ CRS-2405,Trelleborg - 2026 Medical Plan Rewards Program,Done,Adam Ibrahim,Marynd
 CRS-2404,New 8/1 Missing from DPR list ,Done,Brandon Boshers,Brooke Lesser,2026-09-15T17:03:19.304-0400,2026-09-17,monthly,BCBSAZ,30.0,Rewards and Incentives,,Rush,
 CRS-2403,CareFirst Attempt PGs list,Done,Dave Schardt,Dave Schardt,2026-09-15T11:16:51.325-0400,2026-09-18,one-time,CareFirst,60.0,PG,,Rush,
 CRS-2402,Kohler - Member Level Choose Well Credit report (Sept-Nov) - Run 2026-12-31,Backlog,Brandon Boshers,Marynda Eich,2026-09-15T09:43:00.016-0400,,one-time,Kohler,,Rewards and Incentives,,,
-CRS-2401,Kohler - Member Level Choose Well Credit report (Sept-Nov) - Run 2026-12-15,Backlog,Brandon Boshers,Marynda Eich,2026-09-15T09:42:51.487-0400,,one-time,Kohler,,Rewards and Incentives,,,
-CRS-2400,Kohler - Member Level Choose Well Credit report (Sept-Nov) - Run 2026-11-30,Backlog,Brandon Boshers,Marynda Eich,2026-09-15T09:42:42.656-0400,,one-time,Kohler,,Rewards and Incentives,,,
-CRS-2399,Kohler - Member Level Choose Well Credit report (Sept-Nov) - Run 2026-11-15,Backlog,Brandon Boshers,Marynda Eich,2026-09-15T09:42:33.888-0400,,one-time,Kohler,,Rewards and Incentives,,,
+CRS-2401,Kohler - Member Level Choose Well Credit report (Sept-Nov) - Run 2026-12-15,Done,Brandon Boshers,Marynda Eich,2026-09-15T09:42:51.487-0400,2026-12-15,one-time,Kohler,15.0,Rewards and Incentives,,,
+CRS-2400,Kohler - Member Level Choose Well Credit report (Sept-Nov) - Run 2026-11-30,Done,Brandon Boshers,Marynda Eich,2026-09-15T09:42:42.656-0400,2026-11-30,one-time,Kohler,30.0,Rewards and Incentives,,,
+CRS-2399,Kohler - Member Level Choose Well Credit report (Sept-Nov) - Run 2026-11-15,Done,Brandon Boshers,Marynda Eich,2026-09-15T09:42:33.888-0400,2026-11-24,one-time,Kohler,30.0,Rewards and Incentives,,,
 CRS-2398,Kohler - Member Level Choose Well Credit report (Sept-Nov) - Run 2026-10-31,Done,Brandon Boshers,Marynda Eich,2026-09-15T09:42:25.716-0400,2026-11-02,one-time,Kohler,30.0,Rewards and Incentives,,,
 CRS-2397,Kohler - Member Level Choose Well Credit report (Sept-Nov) - Run 2026-10-15,Done,Brandon Boshers,Marynda Eich,2026-09-15T09:42:17.471-0400,2026-10-14,one-time,Kohler,45.0,Rewards and Incentives,,,
 CRS-2396,Kohler - Member Level Choose Well Credit report (Sept-Nov) - Run 2026-09-30,Done,Brandon Boshers,Marynda Eich,2026-09-15T09:42:07.003-0400,2026-09-30,one-time,Kohler,30.0,Rewards and Incentives,,,
@@ -654,7 +777,7 @@ CRS-2093,"Monthly Summary Reports - UC, CalPers, SFHSS",Done,Brandon Boshers,And
 CRS-2092,"Quarterly Summary Reports - LAUSD, SCUSD, SBCUSD",Done,Brandon Boshers,Andrew Taylor,2026-07-15T09:21:26.254-0400,2026-10-13,quarterly,HealthNet - CA,120.0,Coaching,2040-07-31,,CRS-157
 CRS-2090,CareFirst- Baltimore City Public Schools Quarterly PAR Report,Done,Brandon Boshers,Dave Schardt,2026-07-15T09:21:01.490-0400,2026-10-14,quarterly,CareFirst,120.0,Coaching,2036-01-01,,CRS-1085
 CRS-2088,CareFirst- State of Maryland DM Utilization + SLEOLA Quarterly Member lists,Done,Dave Schardt,Dave Schardt,2026-07-15T09:20:39.165-0400,2026-07-15,quarterly,CareFirst,60.0,Coaching,2030-07-15,,CRS-2085
-CRS-2087,CareFirst BCPS and MTA PAR reporting,Done,Dave Schardt,Dave Schardt,2026-07-15T09:20:34.824-0400,2026-07-16,quarterly,CareFirst,10.0,Coaching,2030-07-15,,CRS-2086
+CRS-2087,CareFirst BCPS and MTA PAR reporting,Done,Dave Schardt,Dave Schardt,2026-07-15T09:20:34.824-0400,2026-07-16,quarterly,CareFirst,75.0,Coaching,2030-07-15,,CRS-2086
 CRS-2082,Monthly Lifestyle Coaching Report,Done,Brandon Boshers,Brooke Lesser,2026-07-14T09:01:12.004-0400,2026-08-13,monthly,BCBSAZ,45.0,Coaching,2040-07-31,,CRS-67
 CRS-2081,CareFirst New Registered Users Reporting,Done,Dave Schardt,Dave Schardt,2026-07-14T09:01:03.621-0400,2026-08-17,monthly,CareFirst,15.0,Digital Engagement,2036-07-15,,CRS-87
 CRS-2080,CareFirst WDM Ops Dashboard,Done,Dave Schardt,Dave Schardt,2026-07-14T09:01:01.377-0400,2026-08-19,monthly,CareFirst,180.0,Digital Engagement,2036-07-15,,CRS-88
@@ -1232,7 +1355,7 @@ CRS-1454,CareFirst WDM Weekly Billing Counts,Done,Dave Schardt,Dave Schardt,2026
 CRS-1453,2025 Chronic Cond Mgmt Performance Report,Done,Brandon Boshers,Ginger Maloy,2026-03-19T15:03:23.645-0400,2026-03-25,one-time,SOT,120.0,Outcomes,,Rush,
 CRS-1452,USI- Biometric Improvement,Done,Brandon Boshers,Kathleen MacAllister,2026-03-19T15:00:43.219-0400,2026-05-22,one-time,USI,840.0,Custom,,"business-form, business-form-97",
 CRS-1451,USI- Report of Linked Tracker,Done,Scott Mann,Kathleen MacAllister,2026-03-19T14:53:47.176-0400,2026-04-26,one-time,USI,60.0,Custom,,"business-form, business-form-97",
-CRS-1450, Emory University/Healthcare Reporting Requests for Physical Activity Part 6 of 6,Backlog,Dave Schardt,Amber Goodwin,2026-03-19T12:13:04.261-0400,,one-time,,,Challenges,,,
+CRS-1450, Emory University/Healthcare Reporting Requests for Physical Activity Part 6 of 6,Done,Dave Schardt,Amber Goodwin,2026-03-19T12:13:04.261-0400,2026-12-11,one-time,,60.0,Challenges,,,
 CRS-1449,Emory University/Healthcare Reporting Requests for Physical Activity Part 5 of 6,Done,Dave Schardt,Amber Goodwin,2026-03-19T12:11:17.246-0400,2026-09-10,one-time,,60.0,Challenges,,,
 CRS-1448, Emory University/Healthcare Reporting Requests for Physical Activity Part 4 of 6,Done,Dave Schardt,Amber Goodwin,2026-03-19T12:08:49.318-0400,2026-06-15,one-time,Emory,240.0,Challenges,,,
 CRS-1447,Emory University/Healthcare Reporting Requests for Physical Activity Part 3 of 6,Done,Dave Schardt,Amber Goodwin,2026-03-19T12:07:07.322-0400,2026-06-05,one-time,Emory,60.0,Challenges,,,
@@ -1607,7 +1730,7 @@ CRS-1068,CareFirst - Omada Invoicing updates,Done,Dave Schardt,Dave Schardt,2026
 CRS-1067,SCCAREFIRST - Missing Claims for Total Wine Members,Cancelled,Deanna Farmer,Deanna Farmer,2026-01-12T16:38:28.701-0500,,one-time,CareFirst,,Custom,,Rush,
 CRS-1066,AEP Coaching & CTQ Enrollment Report for AEP Tobacco Surcharge 2026,Done,Dave Schardt,Deborah Prusaczyk,2026-01-12T16:15:44.905-0500,2026-02-05,one-time,AEP,30.0,Custom,,,
 CRS-1065,"DELTA- URGENT 2025 Galileo file loaded 1/9, need to see who earned",Done,Adam Ibrahim,Neely Niemann,2026-01-12T15:22:21.361-0500,2026-01-16,one-time,Delta,180.0,Rewards and Incentives,,Rush,
-CRS-1064,CareFirst- Fairfax County Public Schools Monthly Challenge Report,In Progress,Adam Ibrahim,Carl Veenendaal,2026-01-12T14:07:19.930-0500,2026-04-09,monthly,CareFirst,460.0,Challenges,,"business-form, business-form-97",
+CRS-1064,CareFirst- Fairfax County Public Schools Monthly Challenge Report,Done,Adam Ibrahim,Carl Veenendaal,2026-01-12T14:07:19.930-0500,2026-12-07,monthly,CareFirst,460.0,Challenges,,"business-form, business-form-97",
 CRS-1063,CareFirst- Lockheed Member Data,Done,Brandon Boshers,Carl Veenendaal,2026-01-12T12:11:41.416-0500,2026-01-29,one-time,CareFirst,120.0,Care Management,,Rush,
 CRS-1062,Niagara Custom Report: All Responses for Nicotine Attestation - 2026,Done,Brandon Boshers,Luke Staebell,2026-01-12T11:48:03.812-0500,2026-02-02,weekly,Niagara Bottling Company,240.0,Custom,,"business-form, business-form-97",
 CRS-1061,SHBP- Real Age Completion Test,Done,Brandon Boshers,Brandeus Davis,2026-01-10T05:00:58.699-0500,2026-01-16,weekly,SHBP,25.0,Onboarding,2040-07-31,,CRS-65
@@ -1853,7 +1976,7 @@ CRS-814,"Monthly Summary Reports - UC, CalPers, SFHSS",Done,Brandon Boshers,Andr
 CRS-813,CareFirst - CTQ Monthly Reports,Done,Adam Ibrahim,Adam Ibrahim,2025-11-18T05:00:23.073-0500,2025-12-16,monthly,CareFirst,60.0,Digital Therapeutics,2040-08-24,,CRS-315
 CRS-812,EMD Millipore- Monthly Non-completers of Biometric Screening and Annual Physical Among Registered Population,Done,Brandon Boshers,Conner Erickson,2025-11-18T05:00:21.364-0500,2025-12-15,monthly,EMD,30.0,Rewards and Incentives,2035-08-01,,CRS-318
 CRS-811,EMD Millipore- Monthly EMD Millipore- Non-Registrant Report- Danvers location,Done,Brandon Boshers,Conner Erickson,2025-11-18T05:00:16.161-0500,2025-12-15,monthly,EMD,30.0,Rewards and Incentives,2035-08-01,,CRS-427
-CRS-810,CareFirst- CareFirst BoB Blue Rewards Incentive Data,Backlog,Scott Mann,Carl Veenendaal,2025-11-17T16:48:24.938-0500,,one-time,CareFirst,,Health Insights,,"business-form, business-form-97",
+CRS-810,CareFirst- CareFirst BoB Blue Rewards Incentive Data,Blocked,Scott Mann,Carl Veenendaal,2025-11-17T16:48:24.938-0500,,one-time,CareFirst,,Health Insights,,"business-form, business-form-97",
 CRS-809,Blue Rewards Earners -- ATTENTION REQUIRED,Done,Dave Schardt,Carl Veenendaal,2025-11-17T16:33:11.279-0500,2025-11-20,one-time,CareFirst,60.0,Rewards and Incentives,,Rush,
 CRS-808,Python - Need report automation in place,Cancelled,Dave Schardt,Dave Schardt,2025-11-17T09:28:39.711-0500,,one-time,Client Not Listed,,Custom,,Rush,
 CRS-807,State of TN - LEA & LG Eligibility and Engagement Rates,Done,Brandon Boshers,Julianne Levisohn,2025-11-17T08:43:11.783-0500,2025-12-08,semiannual,SOT,120.0,Digital Engagement,,,
@@ -2047,7 +2170,7 @@ CRS-615,SHBP: 2024 metrics for activities,Done,Brandon Boshers,Andrea Chait,2025
 CRS-614,BCBSAZ - Monthly Placemat (Member Count) Report,Done,Adam Ibrahim,Deanna Farmer,2025-10-10T05:00:21.373-0400,2025-11-10,monthly,BCBSAZ,15.0,Custom,2040-08-29,,CRS-225
 CRS-613,HealthNet - UC ERN Combo Report,Done,Adam Ibrahim,Andrew Taylor,2025-10-10T05:00:16.636-0400,2025-11-13,monthly,HealthNet - CA,20.0,Digital Therapeutics,2040-08-16,,CRS-324
 CRS-612,CareFirst Care Mgmt- Care Coordination and Diabetes Virtual Care (Omada) Monthly Reporting New Development,Backlog,Scott Mann,Scott Mann,2025-10-09T17:41:22.897-0400,,monthly,CareFirst,480.0,Care Management,,,
-CRS-611,CareFirst - IDS Mailing Campaign for Care Management,Done,Adam Ibrahim,Brook Baldwin,2025-10-09T14:52:09.048-0400,2026-07-23,one-time,,80.0,Care Management,,,
+CRS-611,CareFirst - IDS Mailing Campaign for Care Management,Done,Adam Ibrahim,Brook Baldwin,2025-10-09T14:52:09.048-0400,2026-11-23,one-time,,80.0,Care Management,,,
 CRS-610,CareFirst- FEP Coaching Outcomes Analysis,Done,Scott Mann,Scott Mann,2025-10-09T12:53:08.561-0400,2026-07-28,one-time,CareFirst,360.0,Outcomes,,,
 CRS-609,SOT - Identify LEA/LG agencies with low engagement,Done,Brandon Boshers,Julianne Levisohn,2025-10-09T10:24:01.830-0400,2025-10-31,one-time,SOT,200.0,Digital Engagement,,,
 CRS-608,CareFirst- Care Management September IDS to WDM coaching qualified analysis,Done,Adam Ibrahim,Scott Mann,2025-10-09T09:46:40.560-0400,2025-10-09,one-time,,160.0,Care Management,,Rush,

@@ -1,27 +1,31 @@
 key,summary,assignee,reporter,created,frequency,client,estimated_completion_time,task_type,recurring_end_date,recurring_start_date
+CRS-2878,CareFirst Omada Monthly Analytics (html),Scott Mann,Dave Schardt,2026-12-15T15:21:43.156-0500,monthly,,60.0,Digital Therapeutics,2027-12-31,2026-12-16
+CRS-2859,2027 Care Management Marketing Extracts,Adam Ibrahim,Brook Baldwin,2026-12-13T20:48:02.366-0500,monthly,CareFirst,,Marketing,2027-12-15,2027-01-15
+CRS-2799,Koch Monthly Steps for Health Report - Biweekly,Brandon Boshers,Luke Staebell,2026-12-01T10:01:08.414-0500,biweekly,Koch,15.0,Rewards and Incentives,2027-01-08,2026-12-11
+CRS-2763,Lennar - 2027 Wellbeing Rewards INT0091 Payout Schedule,Brandon Boshers,Marynda Eich,2026-11-24T17:13:34.537-0500,monthly,Lennar,,Rewards and Incentives,2027-01-01,2027-01-01
 CRS-2640,Lennar Monthly Weight Report,Brandon Boshers,Marynda Eich,2026-10-28T16:34:30.964-0400,monthly,Lennar,15.0,Outcomes,2025-11-01,2026-10-28
-CRS-2609,CF Coaching Outreach Frequency Attempts,Dave Schardt,Dave Schardt,2026-10-21T11:32:11.381-0400,quarterly,,,PG,2031-11-10,2026-10-21
-CRS-2571,CareFirst PG Weekly Update,Dave Schardt,Dave Schardt,2026-10-15T11:54:33.572-0400,weekly,CareFirst,30.0,PG,2027-04-19,2026-10-19
+CRS-2609,CF Coaching Outreach Frequency Attempts,Dave Schardt,Dave Schardt,2026-10-21T11:32:11.381-0400,quarterly,,420.0,PG,2031-11-10,2026-10-21
+CRS-2571,CareFirst PG Weekly Update,Dave Schardt,Dave Schardt,2026-10-15T11:54:33.572-0400,weekly,CareFirst,30.0,PG,2027-12-31,2026-10-19
 CRS-2257,Lennar Weekly Challenge Report,Brandon Boshers,Marynda Eich,2026-08-17T09:24:51.407-0400,weekly,Lennar,15.0,Challenges,2026-10-05,2026-08-24
 CRS-2208,Ensemble Health - 2026-27 LiveWELL Wellness Incentive,Brandon Boshers,Kathleen MacAllister,2026-08-07T09:25:52.892-0400,biweekly,Ensemble Health,30.0,Rewards and Incentives,2026-09-25,2026-08-21
 CRS-2188,Quarterly CF Coaching and Topics report,Brandon Boshers,Scott Mann,2026-08-03T11:20:57.575-0400,quarterly,CareFirst,90.0,Coaching,2035-08-31,2026-10-15
-CRS-2086,CareFirst BCPS and MTA PAR reporting,Dave Schardt,Dave Schardt,2026-07-14T17:18:39.012-0400,quarterly,CareFirst,,Coaching,2030-07-15,2026-07-15
+CRS-2086,CareFirst BCPS and MTA PAR reporting,Dave Schardt,Dave Schardt,2026-07-14T17:18:39.012-0400,quarterly,CareFirst,75.0,Coaching,2027-12-31,2026-07-15
 CRS-2085,CareFirst- State of Maryland DM Utilization + SLEOLA Quarterly Member lists,Dave Schardt,Dave Schardt,2026-07-14T17:13:20.184-0400,quarterly,CareFirst,60.0,Coaching,2030-07-15,2026-07-15
-CRS-2083,CareFirst- State of Maryland Goals and Goal Categories,Dave Schardt,Dave Schardt,2026-07-14T16:19:31.427-0400,quarterly,CareFirst,,Coaching,2030-07-15,2026-07-15
+CRS-2083,CareFirst- State of Maryland Goals and Goal Categories,Dave Schardt,Dave Schardt,2026-07-14T16:19:31.427-0400,quarterly,CareFirst,45.0,Coaching,2027-12-31,2026-07-15
 CRS-2024,BCBS AZ- Sundt strong DPR - Weekly,Brandon Boshers,Brooke Lesser,2026-07-08T16:35:20.473-0400,weekly,BCBSAZ,15.0,Rewards and Incentives,2027-07-02,2026-07-10
 CRS-2023,Carefirst - Monthly ADR Rewards Invoicing ,Adam Ibrahim,Adam Ibrahim,2026-07-08T15:41:25.448-0400,monthly,CareFirst,220.0,Rewards and Incentives,2038-07-28,2026-07-08
 CRS-1940,Wellstar: Response data on Financial Assessment,Brandon Boshers,Andrea Chait,2026-06-19T09:32:46.857-0400,quarterly,Wellstar,90.0,Rewards and Incentives,2027-10-15,2026-10-12
 CRS-1827,Loews Weekly Custom Report,Brandon Boshers,Luke Staebell,2026-06-02T15:24:50.288-0400,weekly,Loews Hotels,300.0,Rewards and Incentives,2027-01-05,2026-06-08
 CRS-1758,CareFirst Weekly Mercy Health May Steps Challenge,Dave Schardt,Dave Schardt,2026-05-18T10:35:32.981-0400,weekly,CareFirst,20.0,Challenges,2026-06-05,2026-05-15
-CRS-1744,BCI Refire Error 5.1.26 - Update and Evaluate Loss,Brandon Boshers,Andrew Taylor,2026-05-14T13:04:26.224-0400,monthly,BCI,360.0,Rewards and Incentives,2027-01-14,2026-08-14
+CRS-1744,BCI Refire Error 5.1.26 - Update and Evaluate Loss,Brandon Boshers,Andrew Taylor,2026-05-14T13:04:26.224-0400,monthly,BCI,360.0,Rewards and Incentives,2027-01-01,2026-08-14
 CRS-1654,AutoZone 2026 Monthly Reward Report,Brandon Boshers,Christy Wilson,2026-04-27T09:26:16.446-0400,monthly,AutoZone,45.0,Rewards and Incentives,2032-05-01,2026-05-15
-CRS-1540,CareFirst Billing File updates,Dave Schardt,Dave Schardt,2026-04-06T10:58:50.063-0400,monthly,CareFirst,60.0,Billing,2030-04-05,2026-04-07
+CRS-1540,CareFirst Billing File updates,Dave Schardt,Dave Schardt,2026-04-06T10:58:50.063-0400,monthly,CareFirst,90.0,Billing,2030-04-05,2026-04-07
 CRS-1535,2025 Wellstar Program Report - Final Screening Activity,Brandon Boshers,Andrea Chait,2026-04-05T15:47:48.463-0400,monthly,Wellstar,30.0,Rewards and Incentives,2025-11-01,2025-08-10
-CRS-1511,BCI Incentive Error Support - Quarterly,Brandon Boshers,Andrew Taylor,2026-03-31T10:38:18.990-0400,quarterly,BCI,120.0,Rewards and Incentives,2027-01-31,2026-06-30
+CRS-1511,BCI Incentive Error Support - Quarterly,Brandon Boshers,Andrew Taylor,2026-03-31T10:38:18.990-0400,quarterly,BCI,120.0,Rewards and Incentives,2027-01-01,2026-06-30
 CRS-1475,Transamerica 2026 monthly incentive completions,Brandon Boshers,Danielle Teel,2026-03-26T08:39:11.698-0400,monthly,Transamerica,30.0,Rewards and Incentives,2026-12-31,2026-04-12
-CRS-1466,CareFirst Quarterly PG Ops member lists,Dave Schardt,Dave Schardt,2026-03-20T18:17:04.931-0400,quarterly,CareFirst,,Coaching,2027-02-26,2026-05-29
-CRS-1443,CareFirst WDM Weekly Billing Counts,Dave Schardt,Dave Schardt,2026-03-18T17:04:22.649-0400,weekly,CareFirst,30.0,Coaching,2026-12-28,2026-03-23
-CRS-1324,CareFirst - ADR Redemption Report Biweekly Ftp Drop,Adam Ibrahim,Adam Ibrahim,2026-02-27T10:11:07.062-0500,biweekly,,,Rewards and Incentives,2039-02-24,2026-03-05
+CRS-1466,CareFirst Quarterly PG Ops member lists,Dave Schardt,Dave Schardt,2026-03-20T18:17:04.931-0400,quarterly,CareFirst,60.0,Coaching,2027-12-31,2026-05-29
+CRS-1443,CareFirst WDM Weekly Billing Counts,Dave Schardt,Dave Schardt,2026-03-18T17:04:22.649-0400,weekly,CareFirst,30.0,Coaching,2027-12-31,2026-03-23
+CRS-1324,CareFirst - ADR Redemption Report Biweekly Ftp Drop,Adam Ibrahim,Adam Ibrahim,2026-02-27T10:11:07.062-0500,biweekly,,30.0,Rewards and Incentives,2039-02-24,2026-03-05
 CRS-1298,Cencora-  Weekly Tobacco Report,Brandon Boshers,Marynda Eich,2026-02-20T14:47:22.814-0500,weekly,Cencora,10.0,Rewards and Incentives,2026-06-05,2026-02-27
 CRS-1269,Mercy Health February Challenge Report,Dave Schardt,Dave Schardt,2026-02-16T12:09:56.237-0500,weekly,,,Challenges,2026-03-06,2026-02-16
 CRS-1241,SSM Health points earned by Ministry Name Quarterly report,Brandon Boshers,Shylah Negovan,2026-02-12T12:10:57.490-0500,monthly,SSM,15.0,Rewards and Incentives,2027-02-01,2026-04-06
@@ -32,15 +36,15 @@ CRS-963,Carelinx's Identification File Using ADT File from Cigna,Brandon Boshers
 CRS-956,Trelleborg - 2026 Medical Plan Rewards Program,Adam Ibrahim,Marynda Eich,2025-12-17T12:31:23.353-0500,biweekly,Trelleborg,30.0,Rewards and Incentives,2040-12-31,2025-08-04
 CRS-955,Niagara Custom Report; Incentive: Nicotine Attestation- 2026,Brandon Boshers,Luke Staebell,2025-12-17T11:50:47.913-0500,weekly,Niagara Bottling Company,15.0,Rewards and Incentives,2026-04-03,2025-12-26
 CRS-914,CareFirst - Medstar Bi-Weekly RAT Extract,Brandon Boshers,Carl Veenendaal,2025-12-10T14:03:57.485-0500,biweekly,CareFirst,15.0,Digital Engagement,2035-12-14,2026-01-08
-CRS-869,Omada Monthly file,Adam Ibrahim,Adam Ibrahim,2025-12-04T10:31:53.642-0500,monthly,,60.0,Marketing,1945-12-15,2025-12-19
-CRS-850,ENSEMBLE LIVE WELL REWARDS - Monthly File,Brandon Boshers,Kathleen MacAllister,2025-12-01T10:01:41.003-0500,monthly,Ensemble Health,30.0,Rewards and Incentives,2030-12-10,2025-12-10
+CRS-869,Omada Monthly file,Adam Ibrahim,Adam Ibrahim,2025-12-04T10:31:53.642-0500,monthly,,60.0,Marketing,2025-12-31,2025-12-19
+CRS-850,ENSEMBLE LIVE WELL REWARDS - Monthly File,Brandon Boshers,Kathleen MacAllister,2025-12-01T10:01:41.003-0500,monthly,Ensemble Health,30.0,Rewards and Incentives,2027-01-01,2025-12-10
 CRS-794,Weekly Mercy Health Progress Report,Scott Mann,Dave Schardt,2025-11-14T10:06:46.011-0500,weekly,,,Challenges,2025-12-05,2025-11-21
 CRS-744,Monthly Wellhub Activity Ingestion,Brandon Boshers,Andrea Chait,2025-11-07T10:17:34.703-0500,monthly,LAFRA,15.0,Fitness,2041-08-31,2025-12-15
 CRS-691,SHBP: Annual metrics for activities,Brandon Boshers,Andrea Chait,2025-10-22T17:30:23.536-0400,annual,SHBP,120.0,Rewards and Incentives,2035-10-01,2026-07-01
-CRS-679,CareFirst - Monthly Omada file transfer,Dave Schardt,Dave Schardt,2025-10-21T12:45:49.907-0400,monthly,CareFirst,30.0,Digital Therapeutics,2028-10-02,2025-11-03
+CRS-679,CareFirst - Monthly Omada file transfer,Dave Schardt,Dave Schardt,2025-10-21T12:45:49.907-0400,monthly,CareFirst,60.0,Digital Therapeutics,2028-10-02,2025-11-03
 CRS-504,CareFirst Incentive Counts by Employer Group - QBR ,Adam Ibrahim,Scott Mann,2025-09-16T05:57:00.007-0400,quarterly,CareFirst,60.0,Rewards and Incentives,2040-09-12,2025-12-08
-CRS-427,EMD Millipore- Monthly EMD Millipore- Non-Registrant Report- Danvers location,Brandon Boshers,Conner Erickson,2025-09-05T15:11:21.477-0400,monthly,EMD,30.0,Rewards and Incentives,2035-08-01,2025-10-15
-CRS-363,CareFirst Billing - Biometrics,Dave Schardt,Dave Schardt,2025-08-18T15:07:29.697-0400,monthly,CareFirst,,Billing,2040-08-01,2025-09-01
+CRS-427,EMD Millipore- Monthly EMD Millipore- Non-Registrant Report- Danvers location,Brandon Boshers,Conner Erickson,2025-09-05T15:11:21.477-0400,monthly,EMD,30.0,Rewards and Incentives,2026-12-15,2025-10-15
+CRS-363,CareFirst Billing - Biometrics,Dave Schardt,Dave Schardt,2025-08-18T15:07:29.697-0400,monthly,CareFirst,,Billing,2027-12-31,2025-09-01
 CRS-362,Cencora (Amerisource Bergen prior) Challenge (Location) Report,Dave Schardt,Dave Schardt,2025-08-18T13:14:04.721-0400,monthly,Cencora,30.0,Challenges,2037-08-14,2025-08-14
 CRS-358,CareFirst - Care Management Billing File Review Process,Adam Ibrahim,Adam Ibrahim,2025-08-18T05:50:52.892-0400,monthly,CareFirst,200.0,Billing,2040-08-17,2025-08-18
 CRS-329,HealthNet - CA IFP Bi Annual Update,Adam Ibrahim,Andrew Taylor,2025-08-14T16:26:26.665-0400,semiannual,HealthNet - CA,30.0,Custom,2040-08-15,2026-01-15
@@ -50,10 +54,10 @@ CRS-326,"HealthNet - LAUSD, SCUSD, SBCUSD Activity Report (Quarterly)",Adam Ibra
 CRS-325,HealthNet - All PHID - Health Net Metrics (*Internal),Adam Ibrahim,Andrew Taylor,2025-08-14T16:10:44.770-0400,monthly,HealthNet - CA,20.0,Custom,2040-08-11,2025-08-10
 CRS-324,HealthNet - UC and PHID173215 ERN Combo Report,Adam Ibrahim,Andrew Taylor,2025-08-14T16:07:45.619-0400,monthly,HealthNet - CA,20.0,Digital Therapeutics,2040-08-16,2025-08-08
 CRS-320,CareFirst Ops Dashboard refresh,Brandon Boshers,Dave Schardt,2025-08-14T10:38:08.634-0400,monthly,CareFirst,15.0,Custom,2040-09-12,2025-09-12
-CRS-318,EMD Millipore- Monthly Non-completers of Biometric Screening and Annual Physical Among Registered Population,Brandon Boshers,Conner Erickson,2025-08-14T09:21:21.601-0400,monthly,EMD,30.0,Rewards and Incentives,2035-08-01,2025-10-15
+CRS-318,EMD Millipore- Monthly Non-completers of Biometric Screening and Annual Physical Among Registered Population,Brandon Boshers,Conner Erickson,2025-08-14T09:21:21.601-0400,monthly,EMD,30.0,Rewards and Incentives,2026-12-15,2025-10-15
 CRS-315,CareFirst - CTQ Monthly Reports,Adam Ibrahim,Adam Ibrahim,2025-08-13T17:20:15.020-0400,monthly,CareFirst,60.0,Digital Therapeutics,2040-08-24,2025-08-15
 CRS-314,BCBSAZ - Detail Points Report and Create your Own Challenge ,Adam Ibrahim,Brooke Lesser,2025-08-13T17:16:50.088-0400,monthly,BCBSAZ,60.0,Rewards and Incentives,2026-04-21,2025-09-12
-CRS-274,CareFirst Billing - WDM,Dave Schardt,Dave Schardt,2025-08-11T09:58:55.045-0400,monthly,CareFirst,60.0,Billing,2040-08-27,2025-09-01
+CRS-274,CareFirst Billing - WDM,Dave Schardt,Dave Schardt,2025-08-11T09:58:55.045-0400,monthly,CareFirst,60.0,Billing,2027-12-31,2025-09-01
 CRS-264,CareFirst Weekly Mercy Health Dest Steps Challenge,Dave Schardt,Dave Schardt,2025-08-07T16:56:28.507-0400,weekly,CareFirst,,Challenges,2025-09-05,2025-08-15
 CRS-255,BCI - House Monthly Rewards Reports,Adam Ibrahim,Andrew Taylor,2025-08-05T14:51:29.805-0400,monthly,BCI,120.0,Rewards and Incentives,2026-10-22,2025-08-05
 CRS-227,USI - Coaching Member Counts & MAU,Adam Ibrahim,Kathleen MacAllister,2025-08-01T16:06:16.643-0400,monthly,USI,15.0,Digital Engagement,2040-08-31,2025-08-01
@@ -62,7 +66,7 @@ CRS-225,BCBSAZ - Monthly Placemat (Member Count) Report,Adam Ibrahim,Deanna Farm
 CRS-223,CareFirst - PG's quarterly metric feeder (Jon auto runs on the 12th),Adam Ibrahim,Adam Ibrahim,2025-08-01T15:48:32.404-0400,quarterly,CareFirst,45.0,PG,2040-08-30,2025-08-04
 CRS-222,"CareFirst - ERN Monthly Billing (DPP, WL, ME)",Adam Ibrahim,Adam Ibrahim,2025-08-01T15:44:13.011-0400,monthly,CareFirst,150.0,Billing,2040-08-22,2025-08-04
 CRS-221,Delta Air DHR and DWR Activity Report,Dave Schardt,Dave Schardt,2025-08-01T15:26:35.219-0400,monthly,Delta,30.0,Digital Engagement,2026-09-04,2025-08-11
-CRS-219,CareFirst Billing - Omada,Dave Schardt,Dave Schardt,2025-08-01T15:10:52.955-0400,monthly,CareFirst,60.0,Billing,2040-08-13,2025-08-01
+CRS-219,CareFirst Billing - Omada,Dave Schardt,Dave Schardt,2025-08-01T15:10:52.955-0400,monthly,CareFirst,120.0,Billing,2040-08-13,2025-08-01
 CRS-218,CareFirst Billing - Care Coordinator,Dave Schardt,Dave Schardt,2025-08-01T15:09:58.076-0400,monthly,CareFirst,30.0,Billing,2026-04-29,2025-08-01
 CRS-211,LAPRA & LAFRA: # of coaching sessions,Adam Ibrahim,Andrea Chait,2025-07-31T14:36:48.283-0400,quarterly,LAPRA,20.0,Coaching,2040-07-31,2025-10-15
 CRS-207,Test,Brandon Boshers,Brandon Boshers,2025-07-31T10:47:14.076-0400,daily,SHBP,45.0,Care Management,2025-07-29,2025-07-01
@@ -94,10 +98,10 @@ CRS-136,Lennar Biweekly GLP1 Marketing Email - Temp Custom Process,Brandon Boshe
 CRS-135,Discovery - Monthly Reporting By Cohort table,Brandon Boshers,Marynda Eich,2025-07-30T11:14:46.406-0400,monthly,RehlKo,45.0,Digital Engagement,2025-12-31,2025-08-10
 CRS-134,Koch Monthly Steps for Health Report,Brandon Boshers,Molly Whalen,2025-07-30T11:08:05.594-0400,monthly,Koch,45.0,Rewards and Incentives,2040-07-31,2025-08-05
 CRS-133,SSM Health Systems - Health Rewards Earned,Dave Schardt,Dave Schardt,2025-07-30T10:49:14.330-0400,quarterly,SSM,30.0,Rewards and Incentives,2026-10-20,2025-08-21
-CRS-132,Parsons - Rewards Completion Report,Dave Schardt,Dave Schardt,2025-07-30T10:47:50.826-0400,monthly,Parsons,15.0,Rewards and Incentives,2040-07-16,2025-08-04
-CRS-131,CareFirst - Quarterly Digital/Attempt PG's,Dave Schardt,Dave Schardt,2025-07-30T10:46:07.732-0400,quarterly,CareFirst,45.0,Digital Engagement,2040-07-16,2025-10-15
-CRS-130,Delta - MAU send KS/AL,Dave Schardt,Dave Schardt,2025-07-30T10:43:53.347-0400,monthly,Delta,10.0,Digital Engagement,2040-07-16,2025-08-11
-CRS-129,Delta - No Rewards MAU,Dave Schardt,Dave Schardt,2025-07-30T10:42:34.440-0400,monthly,Delta,30.0,Digital Engagement,2040-07-16,2025-08-11
+CRS-132,Parsons - Rewards Completion Report,Dave Schardt,Dave Schardt,2025-07-30T10:47:50.826-0400,monthly,Parsons,30.0,Rewards and Incentives,2040-07-16,2025-08-04
+CRS-131,CareFirst - Quarterly Digital/Attempt PG's,Dave Schardt,Dave Schardt,2025-07-30T10:46:07.732-0400,quarterly,CareFirst,180.0,Digital Engagement,2040-07-16,2025-10-15
+CRS-130,Delta - MAU send KS/AL,Dave Schardt,Dave Schardt,2025-07-30T10:43:53.347-0400,monthly,Delta,10.0,Digital Engagement,2026-11-10,2025-08-11
+CRS-129,Delta - No Rewards MAU,Dave Schardt,Dave Schardt,2025-07-30T10:42:34.440-0400,monthly,Delta,30.0,Digital Engagement,2027-04-08,2025-08-11
 CRS-128,Custom QBR Tasks,Brandon Boshers,Scott Mann,2025-07-30T09:54:41.767-0400,quarterly,CareFirst,210.0,QBR,2040-07-31,2025-09-14
 CRS-127,Monthly Medical Plan File Member Level File,Brandon Boshers,Marynda Eich,2025-07-30T09:50:16.530-0400,monthly,Kohler,45.0,Rewards and Incentives,2040-07-31,2025-08-10
 CRS-126,Wellness Summary - BiWeekly Custom Extract,Brandon Boshers,Caroline Koller,2025-07-30T09:48:45.959-0400,biweekly,NextEra,30.0,Rewards and Incentives,2040-07-31,2025-08-07
@@ -110,7 +114,7 @@ CRS-120,Monthly Billing Deliverables,Brandon Boshers,Brandon Boshers,2025-07-30T
 CRS-93,CareFirst FEP Invoice drop,Dave Schardt,Dave Schardt,2025-07-29T18:05:04.882-0400,monthly,CareFirst,20.0,Billing,2026-06-01,2025-08-07
 CRS-92,CareFirst Billing - CFA Send,Dave Schardt,Dave Schardt,2025-07-29T18:03:17.743-0400,monthly,CareFirst,15.0,Billing,2039-07-11,2025-08-07
 CRS-91,CareFirst State of Maryland Survey Response File,Dave Schardt,Dave Schardt,2025-07-29T17:57:11.109-0400,quarterly,CareFirst,60.0,Digital Engagement,2036-07-15,2025-10-15
-CRS-90,CareFirst Monthly PG's (RealAge and Coaching),Dave Schardt,Dave Schardt,2025-07-29T17:55:40.710-0400,monthly,CareFirst,60.0,Digital Engagement,2036-07-15,2025-07-30
+CRS-90,CareFirst Monthly PG's (RealAge and Coaching),Dave Schardt,Dave Schardt,2025-07-29T17:55:40.710-0400,monthly,CareFirst,180.0,Digital Engagement,2036-07-15,2025-07-30
 CRS-89,CareFirst Ovia Incentive Tracking File,Dave Schardt,Dave Schardt,2025-07-29T17:54:25.423-0400,monthly,CareFirst,30.0,Digital Engagement,2036-07-15,2025-08-15
 CRS-88,CareFirst WDM Ops Dashboard,Dave Schardt,Dave Schardt,2025-07-29T17:53:22.267-0400,monthly,CareFirst,20.0,Digital Engagement,2036-07-15,2025-08-15
 CRS-87,CareFirst New Registered Users Reporting,Dave Schardt,Dave Schardt,2025-07-29T17:52:32.494-0400,monthly,CareFirst,15.0,Digital Engagement,2036-07-15,2025-08-15
@@ -121,11 +125,11 @@ CRS-82,CareFirst Weekly Claims,Dave Schardt,Dave Schardt,2025-07-29T17:46:29.678
 CRS-81,Smart Dollar and Ovia Billing Report,Dave Schardt,Dave Schardt,2025-07-29T17:45:15.898-0400,monthly,Client Not Listed,60.0,Billing,2036-07-15,2025-08-05
 CRS-80,CareFirst Top Employers (quaterly report),Dave Schardt,Dave Schardt,2025-07-29T17:43:30.018-0400,quarterly,CareFirst,180.0,Custom,2036-07-15,2025-09-15
 CRS-79,Learning Care Group - Quarterly Tax Incentive Report,Dave Schardt,Dave Schardt,2025-07-29T17:42:00.763-0400,quarterly,Learning Care Group,120.0,Custom,2026-06-15,2025-09-15
-CRS-78,Paramount Detail Points Report - Member Level,Dave Schardt,Dave Schardt,2025-07-29T17:37:00.268-0400,monthly,Paramount / Pro Medica,30.0,Rewards and Incentives,2030-07-15,2025-08-04
-CRS-77,Delta DWR Redemptions Reporting,Dave Schardt,Dave Schardt,2025-07-29T17:35:41.146-0400,monthly,Delta,30.0,Digital Engagement,2030-07-15,2025-08-11
-CRS-76,Delta Air DHR and DWR Activity Report,Dave Schardt,Dave Schardt,2025-07-29T17:35:04.350-0400,monthly,Delta,20.0,Digital Engagement,2030-07-15,2025-08-11
-CRS-75,Delta Air DHR and DWR Rewards Report,Dave Schardt,Dave Schardt,2025-07-29T17:34:19.870-0400,monthly,Delta,30.0,Rewards and Incentives,2030-07-15,2025-08-11
-CRS-74,Delta Division by Department Summary,Dave Schardt,Dave Schardt,2025-07-29T17:33:37.237-0400,monthly,Delta,30.0,Digital Engagement,2030-07-15,2025-08-11
+CRS-78,Paramount Detail Points Report - Member Level,Dave Schardt,Dave Schardt,2025-07-29T17:37:00.268-0400,monthly,Paramount / Pro Medica,30.0,Rewards and Incentives,2027-01-01,2025-08-04
+CRS-77,Delta DWR Redemptions Reporting,Dave Schardt,Dave Schardt,2025-07-29T17:35:41.146-0400,monthly,Delta,30.0,Digital Engagement,2027-04-08,2025-08-11
+CRS-76,Delta Air DHR and DWR Activity Report,Dave Schardt,Dave Schardt,2025-07-29T17:35:04.350-0400,monthly,Delta,20.0,Digital Engagement,2027-04-08,2025-08-11
+CRS-75,Delta Air DHR and DWR Rewards Report,Dave Schardt,Dave Schardt,2025-07-29T17:34:19.870-0400,monthly,Delta,30.0,Rewards and Incentives,2027-04-08,2025-08-11
+CRS-74,Delta Division by Department Summary,Dave Schardt,Dave Schardt,2025-07-29T17:33:37.237-0400,monthly,Delta,30.0,Digital Engagement,2027-04-08,2025-08-11
 CRS-73,BOB Quarterly coaching stats for Mercer (AB's consultant),Brandon Boshers,Brandon Boshers,2025-07-29T16:02:05.878-0400,quarterly,Cencora,30.0,Coaching,2040-07-31,2025-10-05
 CRS-71,Challenge Completions for Current Month Challenge,Brandon Boshers,Caroline Koller,2025-07-29T15:11:53.014-0400,monthly,AEP,30.0,Challenges,2025-12-31,2025-08-19
 CRS-70,Challenge Enrollments and completions for Current Month Challenge,Brandon Boshers,Caroline Koller,2025-07-29T15:11:18.227-0400,monthly,AEP,30.0,Challenges,2040-07-31,2025-08-19
