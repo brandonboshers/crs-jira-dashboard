@@ -44,7 +44,7 @@ CRS-691,SHBP: Annual metrics for activities,Brandon Boshers,Andrea Chait,2025-10
 CRS-679,CareFirst - Monthly Omada file transfer,Dave Schardt,Dave Schardt,2025-10-21T12:45:49.907-0400,monthly,CareFirst,60.0,Digital Therapeutics,2028-10-02,2025-11-03
 CRS-504,CareFirst Incentive Counts by Employer Group - QBR ,Adam Ibrahim,Scott Mann,2025-09-16T05:57:00.007-0400,quarterly,CareFirst,60.0,Rewards and Incentives,2040-09-12,2025-12-08
 CRS-427,EMD Millipore- Monthly EMD Millipore- Non-Registrant Report- Danvers location,Brandon Boshers,Conner Erickson,2025-09-05T15:11:21.477-0400,monthly,EMD,30.0,Rewards and Incentives,2026-12-15,2025-10-15
-CRS-363,CareFirst Billing - Biometrics,Dave Schardt,Dave Schardt,2025-08-18T15:07:29.697-0400,monthly,CareFirst,,Billing,2027-12-31,2025-09-01
+CRS-363,CareFirst Billing - Biometrics,Dave Schardt,Dave Schardt,2025-08-18T15:07:29.697-0400,monthly,CareFirst,423.0,Billing,2027-12-31,2025-09-01
 CRS-362,Cencora (Amerisource Bergen prior) Challenge (Location) Report,Dave Schardt,Dave Schardt,2025-08-18T13:14:04.721-0400,monthly,Cencora,30.0,Challenges,2037-08-14,2025-08-14
 CRS-358,CareFirst - Care Management Billing File Review Process,Adam Ibrahim,Adam Ibrahim,2025-08-18T05:50:52.892-0400,monthly,CareFirst,200.0,Billing,2040-08-17,2025-08-18
 CRS-329,HealthNet - CA IFP Bi Annual Update,Adam Ibrahim,Andrew Taylor,2025-08-14T16:26:26.665-0400,semiannual,HealthNet - CA,30.0,Custom,2040-08-15,2026-01-15
@@ -132,7 +132,7 @@ CRS-75,Delta Air DHR and DWR Rewards Report,Dave Schardt,Dave Schardt,2025-07-29
 CRS-74,Delta Division by Department Summary,Dave Schardt,Dave Schardt,2025-07-29T17:33:37.237-0400,monthly,Delta,30.0,Digital Engagement,2027-04-08,2025-08-11
 CRS-73,BOB Quarterly coaching stats for Mercer (AB's consultant),Brandon Boshers,Brandon Boshers,2025-07-29T16:02:05.878-0400,quarterly,Cencora,30.0,Coaching,2040-07-31,2025-10-05
 CRS-71,Challenge Completions for Current Month Challenge,Brandon Boshers,Caroline Koller,2025-07-29T15:11:53.014-0400,monthly,AEP,30.0,Challenges,2025-12-31,2025-08-19
-CRS-70,Challenge Enrollments and completions for Current Month Challenge,Brandon Boshers,Caroline Koller,2025-07-29T15:11:18.227-0400,monthly,AEP,30.0,Challenges,2040-07-31,2025-08-19
+CRS-70,Challenge Enrollments and completions for Current Month Challenge,Brandon Boshers,Deborah Prusaczyk,2025-07-29T15:11:18.227-0400,monthly,AEP,30.0,Challenges,2027-12-31,2027-01-01
 CRS-69,Monthly Real Age Program Report,Brandon Boshers,Brooke Lesser,2025-07-29T15:07:50.212-0400,monthly,BCBSAZ,45.0,Digital Therapeutics,2026-02-28,2025-08-12
 CRS-67,Monthly Lifestyle Coaching Report,Brandon Boshers,Brooke Lesser,2025-07-29T15:01:50.399-0400,monthly,BCBSAZ,45.0,Coaching,2040-07-31,2025-08-12
 CRS-66,Monthly Detailed Points Reports for Custom Groups,Brandon Boshers,Brooke Lesser,2025-07-29T14:59:15.915-0400,monthly,BCBSAZ,240.0,Rewards and Incentives,2040-07-31,2025-08-12
